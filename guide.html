@@ -151,24 +151,74 @@
 
         <h3>Вариант 1. Для России без VPN — ProxyAPI (карта РФ / СБП)</h3>
         <ol>
-          <li>Зарегистрируйтесь на <a href="https://proxyapi.ru/models/google" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> по электронной почте.</li>
-          <li>Пополните баланс (минимальная сумма пополнения — 200 ₽; оплата только за реальные вопросы, без подписки) и создайте API-ключ. По нашему замеру один вопрос стоит около 10 ₽ на Gemini 3.8 Flash или около 0,17 ₽ на Gemma 4 31B.</li>
-          <li>Откройте в SHUKABASE AI <strong>Настройки → вкладка «ProxyAPI (RU)»</strong>, вставьте ключ, выберите <strong>Gemini 3.8 Flash</strong> (или экономичную <strong>Gemma 4 31B</strong>) и нажмите «Сохранить».</li>
+          <li>Зарегистрируйтесь на <a href="https://proxyapi.ru" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> по электронной почте и подтвердите письмо.</li>
+          <li>В разделе <strong>«Баланс»</strong> пополните счёт картой РФ или через СБП (минимальная сумма пополнения — 200 ₽; оплата только за реальные вопросы, без подписки). По нашему замеру один вопрос стоит около 10 ₽ на Gemini 3.8 Flash или около 0,17 ₽ на Gemma 4 31B.</li>
+          <li>В разделе <strong>«Ключи API»</strong> нажмите <strong>«Создать новый ключ API»</strong> и сразу скопируйте строку (<code>sk-...</code>) — полностью ключ показывается один раз.</li>
+          <li>Откройте в SHUKABASE AI <strong>Настройки → вкладка «ProxyAPI (РФ)»</strong>, вставьте ключ, выберите <strong>Gemini 3.8 Flash</strong> (или экономичную <strong>Gemma 4 31B</strong>) и нажмите «Сохранить».</li>
         </ol>
+        <div class="guide-media">
+          <div class="guide-video-card">
+            <div class="guide-video-card__label"><span>Видеоинструкция: ProxyAPI (РФ, карта / СБП)</span><span>1:00</span></div>
+            <video class="guide-video" controls preload="metadata" playsinline poster="assets/guides/proxyapi_ru_1.webp">
+              <source src="assets/guides/guide_proxyapi_ru.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <details class="guide-shots">
+            <summary class="guide-shots__summary">Пошаговые скриншоты ProxyAPI (4 шага)</summary>
+            <div class="guide-shots__grid">
+              <figure class="guide-shot"><img src="assets/guides/proxyapi_ru_1.webp" alt="Шаг 1: proxyapi.ru — Получить API-ключ" width="1280" height="636" loading="lazy" data-lightbox="1. Откройте proxyapi.ru и нажмите «Получить API-ключ»" /><figcaption>1. Откройте proxyapi.ru и нажмите «Получить API-ключ»</figcaption></figure>
+              <figure class="guide-shot"><img src="assets/guides/proxyapi_ru_2.webp" alt="Шаг 2: Баланс — пополнение от 200 ₽ по СБП или картой РФ" width="1280" height="636" loading="lazy" data-lightbox="2. Раздел «Баланс» → СБП или карта РФ (от 200 ₽)" /><figcaption>2. Раздел «Баланс» → СБП или карта РФ (от 200 ₽)</figcaption></figure>
+              <figure class="guide-shot"><img src="assets/guides/proxyapi_ru_3.webp" alt="Шаг 3: Ключи API — создать и скопировать ключ" width="1280" height="636" loading="lazy" data-lightbox="3. «Ключи API» → создайте ключ и сразу скопируйте" /><figcaption>3. «Ключи API» → создайте ключ и сразу скопируйте</figcaption></figure>
+              <figure class="guide-shot"><img src="assets/guides/proxyapi_ru_4.webp" alt="Шаг 4: SHUKABASE — Настройки, вкладка ProxyAPI (РФ)" width="1280" height="636" loading="lazy" data-lightbox="4. В SHUKABASE: Настройки → ProxyAPI (РФ) → Сохранить" /><figcaption>4. В SHUKABASE: Настройки → ProxyAPI (РФ) → Сохранить</figcaption></figure>
+            </div>
+          </details>
+        </div>
 
         <h3>Вариант 2. Бесплатно — Google AI Studio (вне РФ или с VPN)</h3>
         <ol>
-          <li>Откройте <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com</a> под обычным аккаунтом Google.</li>
-          <li>Нажмите <strong>Get API key → Create API key</strong> и скопируйте строку (начинается с <code>AIzaSy...</code>).</li>
+          <li>Откройте <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/apikey</a> и войдите под обычным аккаунтом Google (карта не нужна).</li>
+          <li>Примите условия сервиса, откройте <strong>API Keys → Create API key</strong>, создайте и скопируйте ключ (новый ключ может активироваться до 1 минуты).</li>
           <li>Откройте <strong>Настройки → вкладка «Google AI Studio (Free)»</strong>, вставьте ключ, оставьте <strong>Gemini 3.8 Flash</strong> и нажмите «Сохранить».</li>
         </ol>
+        <div class="guide-media">
+          <div class="guide-video-card">
+            <div class="guide-video-card__label"><span>Видеоинструкция: бесплатный ключ Google AI Studio</span><span>0:53</span></div>
+            <video class="guide-video" controls preload="metadata" playsinline poster="assets/guides/google_ru_1.webp">
+              <source src="assets/guides/guide_google_ru.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <details class="guide-shots">
+            <summary class="guide-shots__summary">Пошаговые скриншоты Google AI Studio (3 шага)</summary>
+            <div class="guide-shots__grid">
+              <figure class="guide-shot"><img src="assets/guides/google_ru_1.webp" alt="Шаг 1: aistudio.google.com — Get started" width="1280" height="636" loading="lazy" data-lightbox="1. Откройте aistudio.google.com и войдите через Google" /><figcaption>1. Откройте aistudio.google.com и войдите через Google</figcaption></figure>
+              <figure class="guide-shot"><img src="assets/guides/google_ru_2.webp" alt="Шаг 2: API Keys — Create API key и копирование ключа" width="1280" height="636" loading="lazy" data-lightbox="2. В «API Keys» создайте и скопируйте ключ" /><figcaption>2. В «API Keys» создайте и скопируйте ключ</figcaption></figure>
+              <figure class="guide-shot"><img src="assets/guides/google_ru_3.webp" alt="Шаг 3: SHUKABASE — Настройки, вкладка Google AI Studio (Free)" width="1280" height="636" loading="lazy" data-lightbox="3. В SHUKABASE: Настройки → Google AI Studio → Сохранить" /><figcaption>3. В SHUKABASE: Настройки → Google AI Studio → Сохранить</figcaption></figure>
+            </div>
+          </details>
+        </div>
 
         <h3>Вариант 3. Бесплатно — OpenRouter Free (0 ₽)</h3>
         <ol>
-          <li>Зарегистрируйтесь на <a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">openrouter.ai</a> (карта не нужна).</li>
-          <li>Откройте <strong>Keys → Create Key</strong> и скопируйте ключ (<code>sk-or-v1-...</code>).</li>
+          <li>Зарегистрируйтесь на <a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">openrouter.ai</a> по почте или через Google (карта не нужна).</li>
+          <li>Откройте <strong>Keys → Create API Key</strong>, задайте название (например, <code>SHUKABASE</code>) и сразу скопируйте ключ (<code>sk-or-v1-...</code>).</li>
           <li>Откройте <strong>Настройки → вкладка «OpenRouter Free»</strong>, вставьте ключ, выберите <strong>GLM 5.3</strong> или <strong>Gemma 4 31B</strong> и нажмите «Сохранить».</li>
         </ol>
+        <div class="guide-media">
+          <div class="guide-video-card">
+            <div class="guide-video-card__label"><span>Видеоинструкция: бесплатный ключ OpenRouter Free</span><span>0:52</span></div>
+            <video class="guide-video" controls preload="metadata" playsinline poster="assets/guides/openrouter_ru_1.webp">
+              <source src="assets/guides/guide_openrouter_ru.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <details class="guide-shots">
+            <summary class="guide-shots__summary">Пошаговые скриншоты OpenRouter Free (3 шага)</summary>
+            <div class="guide-shots__grid">
+              <figure class="guide-shot"><img src="assets/guides/openrouter_ru_1.webp" alt="Шаг 1: openrouter.ai — Get API key" width="1280" height="636" loading="lazy" data-lightbox="1. Откройте openrouter.ai и нажмите «Get API key»" /><figcaption>1. Откройте openrouter.ai и нажмите «Get API key»</figcaption></figure>
+              <figure class="guide-shot"><img src="assets/guides/openrouter_ru_2.webp" alt="Шаг 2: OpenRouter Keys — Create API Key и копирование" width="1280" height="636" loading="lazy" data-lightbox="2. В «Keys» создайте ключ и сразу скопируйте его" /><figcaption>2. В «Keys» создайте ключ и сразу скопируйте его</figcaption></figure>
+              <figure class="guide-shot"><img src="assets/guides/openrouter_ru_3.webp" alt="Шаг 3: SHUKABASE — Настройки, вкладка OpenRouter Free" width="1280" height="636" loading="lazy" data-lightbox="3. В SHUKABASE: Настройки → OpenRouter Free → Сохранить" /><figcaption>3. В SHUKABASE: Настройки → OpenRouter Free → Сохранить</figcaption></figure>
+            </div>
+          </details>
+        </div>
 
         <h3>Какую модель выбрать, если глаза разбегаются</h3>
         <p>В Настройках отображаются только отобранные текстовые модели (все лишние модели для музыки, картинок и озвучки скрыты). Если на бесплатном ключе Google закончится дневной лимит основной модели, SHUKABASE AI переключится на резервную <strong>Gemma 4 31B</strong> и подпишет, какая модель ответила:</p>
@@ -284,10 +334,46 @@
           <strong>What is an API key?</strong> Think of SHUKABASE AI as your free home study desk, and an API key as your personal library pass to an AI provider. You set it up once in Settings and it stays strictly on your own device.
         </div>
         <ul>
-          <li><strong>Google AI Studio (Free, outside Russia or with VPN):</strong> open <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/apikey</a>, create a key, paste it into Settings → <strong>Google AI Studio (Free)</strong>, and use <strong>Gemini 3.8 Flash</strong> (most accurate in our checks) or <strong>Gemma 4 31B</strong> (higher free daily allowance; quotas are managed by Google and may change). If a free model hits its daily cap, the app switches to Gemma 4 31B and tells you which model answered.</li>
+          <li><strong>Google AI Studio (Free, outside Russia or with VPN):</strong> open <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/apikey</a>, create a key (new keys can take up to 1 minute to activate), paste it into Settings → <strong>Google AI Studio (Free)</strong>, and use <strong>Gemini 3.8 Flash</strong> (most accurate in our checks) or <strong>Gemma 4 31B</strong> (higher free daily allowance; quotas are managed by Google and may change). If a free model hits its daily cap, the app switches to Gemma 4 31B and tells you which model answered.</li>
           <li><strong>OpenRouter Free ($0):</strong> create a key at <a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">openrouter.ai/keys</a>, paste it into Settings → OpenRouter Free, and pick <strong>GLM 5.3</strong> or <strong>Gemma 4 31B</strong>.</li>
-          <li><strong>ProxyAPI (Russia without VPN):</strong> top up a pay-as-you-go balance (minimum 200 ₽) at <a href="https://proxyapi.ru/models/google" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> and paste your key into Settings → ProxyAPI. In our measurements one question costs about 10 ₽ on Gemini 3.8 Flash or about 0.17 ₽ on Gemma 4 31B.</li>
+          <li><strong>ProxyAPI (Russia without VPN):</strong> top up a pay-as-you-go balance (minimum 200 ₽) at <a href="https://proxyapi.ru" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> and paste your key into Settings → ProxyAPI. In our measurements one question costs about 10 ₽ on Gemini 3.8 Flash or about 0.17 ₽ on Gemma 4 31B.</li>
         </ul>
+
+        <h3>Video Walkthrough: Free Google AI Studio Key</h3>
+        <div class="guide-media">
+          <div class="guide-video-card">
+            <div class="guide-video-card__label"><span>Voiced walkthrough with subtitles</span><span>0:51</span></div>
+            <video class="guide-video" controls preload="metadata" playsinline poster="assets/guides/google_en_1.webp">
+              <source src="assets/guides/guide_google_en.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <details class="guide-shots">
+            <summary class="guide-shots__summary">Step-by-step screenshots — Google AI Studio (3 steps)</summary>
+            <div class="guide-shots__grid">
+              <figure class="guide-shot"><img src="assets/guides/google_en_1.webp" alt="Step 1: aistudio.google.com — Get started" width="1280" height="636" loading="lazy" data-lightbox="1. Open aistudio.google.com and sign in with Google" /><figcaption>1. Open aistudio.google.com and sign in with Google</figcaption></figure>
+              <figure class="guide-shot"><img src="assets/guides/google_en_2.webp" alt="Step 2: API Keys — Create API key and copy" width="1280" height="636" loading="lazy" data-lightbox="2. Under API Keys, click Create API key and copy it" /><figcaption>2. Under API Keys, click Create API key and copy it</figcaption></figure>
+              <figure class="guide-shot"><img src="assets/guides/google_en_3.webp" alt="Step 3: SHUKABASE Settings — Google AI Studio (Free)" width="1280" height="636" loading="lazy" data-lightbox="3. In SHUKABASE: Settings → Google AI Studio (Free) → Save" /><figcaption>3. In SHUKABASE: Settings → Google AI Studio (Free) → Save</figcaption></figure>
+            </div>
+          </details>
+        </div>
+
+        <h3>Video Walkthrough: Free OpenRouter Key ($0)</h3>
+        <div class="guide-media">
+          <div class="guide-video-card">
+            <div class="guide-video-card__label"><span>Voiced walkthrough with subtitles</span><span>0:47</span></div>
+            <video class="guide-video" controls preload="metadata" playsinline poster="assets/guides/openrouter_en_1.webp">
+              <source src="assets/guides/guide_openrouter_en.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <details class="guide-shots">
+            <summary class="guide-shots__summary">Step-by-step screenshots — OpenRouter Free (3 steps)</summary>
+            <div class="guide-shots__grid">
+              <figure class="guide-shot"><img src="assets/guides/openrouter_en_1.webp" alt="Step 1: openrouter.ai — Get API key" width="1280" height="636" loading="lazy" data-lightbox="1. Open openrouter.ai and click Get API key" /><figcaption>1. Open openrouter.ai and click Get API key</figcaption></figure>
+              <figure class="guide-shot"><img src="assets/guides/openrouter_en_2.webp" alt="Step 2: OpenRouter Keys — Create API Key and copy" width="1280" height="636" loading="lazy" data-lightbox="2. Under Keys, click Create API Key and copy it right away" /><figcaption>2. Under Keys, click Create API Key and copy it right away</figcaption></figure>
+              <figure class="guide-shot"><img src="assets/guides/openrouter_en_3.webp" alt="Step 3: SHUKABASE Settings — OpenRouter Free" width="1280" height="636" loading="lazy" data-lightbox="3. In SHUKABASE: Settings → OpenRouter Free → Save" /><figcaption>3. In SHUKABASE: Settings → OpenRouter Free → Save</figcaption></figure>
+            </div>
+          </details>
+        </div>
       </section>
 
       <section class="doc-section">

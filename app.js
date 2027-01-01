@@ -164,17 +164,24 @@ const PROVIDERS = [
     metaRu: 'Работает напрямую из России без VPN · Оплата картой РФ или по СБП · Пополнение от 200 ₽, без подписки',
     metaEn: 'Works directly from Russia without VPN · Local RUB cards & SBP · Pay-as-you-go (from 200 ₽)',
     stepsRu: [
-      { t: 'Откройте ProxyAPI', d: 'Зарегистрируйтесь на <a href="https://proxyapi.ru" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> и пополните баланс (минимальная сумма пополнения — 200 ₽). По нашему замеру один вопрос стоит около 10 ₽ на Gemini 3.8 Flash (~20 вопросов на 200 ₽) или около 0,17 ₽ на Gemma 4 31B (более 1 000 вопросов на 200 ₽).' },
-      { t: 'Создайте API-ключ', d: 'В личном кабинете откройте раздел «API ключи», нажмите «Создать ключ» и скопируйте его.' },
-      { t: 'Вставьте ключ в SHUKABASE', d: 'Откройте Настройки → вкладка «ProxyAPI (RU)», вставьте ключ и выберите <strong>Gemini 3.8 Flash</strong> (глубокий разбор) или <strong>Gemma 4 31B</strong> (экономичный вариант).' },
+      { t: 'Откройте ProxyAPI', d: 'Зарегистрируйтесь на <a href="https://proxyapi.ru" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> и в разделе «Баланс» пополните счёт картой РФ или через СБП (минимальная сумма пополнения — 200 ₽). По нашему замеру один вопрос стоит около 10 ₽ на Gemini 3.8 Flash (~20 вопросов на 200 ₽) или около 0,17 ₽ на Gemma 4 31B (более 1 000 вопросов на 200 ₽).' },
+      { t: 'Создайте API-ключ', d: 'В личном кабинете откройте раздел «Ключи API», нажмите «Создать новый ключ API» и сразу скопируйте ключ (<code>sk-...</code>).' },
+      { t: 'Вставьте ключ в SHUKABASE', d: 'Откройте Настройки → вкладка «ProxyAPI (РФ)», вставьте ключ и выберите <strong>Gemini 3.8 Flash</strong> (глубокий разбор) или <strong>Gemma 4 31B</strong> (экономичный вариант).' },
     ],
     stepsEn: [
-      { t: 'Open ProxyAPI', d: 'Create an account at <a href="https://proxyapi.ru" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> and top up your balance (minimum top-up is 200 ₽). In our measurements one question costs about 10 ₽ on Gemini 3.8 Flash or about 0.17 ₽ on Gemma 4 31B.' },
-      { t: 'Generate an API Key', d: 'In your dashboard open API Keys, create a key, and copy it.' },
+      { t: 'Open ProxyAPI', d: 'Create an account at <a href="https://proxyapi.ru" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> and top up your balance via Russian card or SBP (minimum top-up is 200 ₽). In our measurements one question costs about 10 ₽ on Gemini 3.8 Flash or about 0.17 ₽ on Gemma 4 31B.' },
+      { t: 'Generate an API Key', d: 'In your dashboard open API Keys, click “Create new API key”, and copy it immediately.' },
       { t: 'Paste into SHUKABASE', d: 'Open Settings → ProxyAPI tab, paste the key, and choose <strong>Gemini 3.8 Flash</strong> (deep study) or <strong>Gemma 4 31B</strong> (budget option).' },
     ],
     tipRu: 'Удобный вариант для пользователей из России, которым нужен доступ без VPN и без зарубежных карт.',
     tipEn: 'Convenient for users in Russia who want direct access without VPN or foreign cards.',
+    videoRu: { src: 'assets/guides/guide_proxyapi_ru.mp4', poster: 'assets/guides/proxyapi_ru_1.webp', dur: '1:00' },
+    shotsRu: [
+      { src: 'assets/guides/proxyapi_ru_1.webp', cap: '1. Откройте proxyapi.ru и нажмите «Получить API-ключ»' },
+      { src: 'assets/guides/proxyapi_ru_2.webp', cap: '2. Раздел «Баланс» → СБП или карта РФ (от 200 ₽)' },
+      { src: 'assets/guides/proxyapi_ru_3.webp', cap: '3. «Ключи API» → создайте ключ и сразу скопируйте' },
+      { src: 'assets/guides/proxyapi_ru_4.webp', cap: '4. В SHUKABASE: Настройки → ProxyAPI (РФ) → Сохранить' },
+    ],
   },
   {
     id: 'google_free',
@@ -184,16 +191,28 @@ const PROVIDERS = [
     metaEn: 'Free · Gemini 3.8 Flash & Gemma 4 31B · Outside Russia, or with a VPN',
     stepsRu: [
       { t: 'Войдите в Google AI Studio', d: 'Откройте <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/apikey</a> под обычным аккаунтом Google.' },
-      { t: 'Выпустите бесплатный ключ', d: 'Нажмите «Create API key» — банковская карта не нужна, бесплатного дневного лимита обычно хватает для ежедневного изучения книг (лимиты задаются Google и могут меняться).' },
+      { t: 'Выпустите бесплатный ключ', d: 'Нажмите «Create API key» и скопируйте ключ — банковская карта не нужна, новый ключ может активироваться до 1 минуты (бесплатные лимиты задаются Google и могут меняться).' },
       { t: 'Выберите модель в SHUKABASE', d: 'В Настройках выберите вкладку «Google AI Studio (Free)», вставьте ключ и выберите <strong>Gemini 3.8 Flash</strong> (наиболее точная в наших проверках) или <strong>Gemma 4 31B</strong> (более высокий бесплатный лимит).' },
     ],
     stepsEn: [
       { t: 'Open Google AI Studio', d: 'Visit <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/apikey</a> with any Google account.' },
-      { t: 'Create a Free Key', d: 'Click “Create API key” — no credit card needed, with a free daily allowance managed by Google (quotas are not guaranteed and may change).' },
+      { t: 'Create a Free Key', d: 'Click “Create API key” and copy it — no credit card needed; a newly created key can take up to 1 minute to activate (free quotas are managed by Google and may change).' },
       { t: 'Paste into SHUKABASE', d: 'Open Settings → Google AI Studio (Free), paste your key, and pick <strong>Gemini 3.8 Flash</strong> (most accurate in our checks) or <strong>Gemma 4 31B</strong> (higher free allowance).' },
     ],
     tipRu: 'Если у Gemini 3.8 Flash закончится бесплатный дневной лимит, приложение переключится на резервную бесплатную модель Gemma 4 31B и сообщит, какая модель ответила.',
     tipEn: 'If Gemini 3.8 Flash reaches its free daily cap, SHUKABASE AI falls back to Gemma 4 31B and tells you which model answered.',
+    videoRu: { src: 'assets/guides/guide_google_ru.mp4', poster: 'assets/guides/google_ru_1.webp', dur: '0:53' },
+    videoEn: { src: 'assets/guides/guide_google_en.mp4', poster: 'assets/guides/google_en_1.webp', dur: '0:51' },
+    shotsRu: [
+      { src: 'assets/guides/google_ru_1.webp', cap: '1. Откройте aistudio.google.com и войдите через Google' },
+      { src: 'assets/guides/google_ru_2.webp', cap: '2. В «API Keys» создайте и скопируйте ключ' },
+      { src: 'assets/guides/google_ru_3.webp', cap: '3. В SHUKABASE: Настройки → Google AI Studio → Сохранить' },
+    ],
+    shotsEn: [
+      { src: 'assets/guides/google_en_1.webp', cap: '1. Open aistudio.google.com and sign in with Google' },
+      { src: 'assets/guides/google_en_2.webp', cap: '2. Under API Keys, click Create API key and copy it' },
+      { src: 'assets/guides/google_en_3.webp', cap: '3. In SHUKABASE: Settings → Google AI Studio (Free) → Save' },
+    ],
   },
   {
     id: 'openrouter_free',
@@ -203,16 +222,28 @@ const PROVIDERS = [
     metaEn: 'Free · GLM 5.3 & Gemma 4 31B (community free endpoints, rate limits apply)',
     stepsRu: [
       { t: 'Создайте аккаунт OpenRouter', d: 'Зайдите на <a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">openrouter.ai/keys</a> (карта не требуется).' },
-      { t: 'Создайте API-ключ', d: 'Нажмите «Create Key» и скопируйте строку, начинающуюся с <code>sk-or-...</code>.' },
+      { t: 'Создайте API-ключ', d: 'Нажмите «Create API Key», задайте имя и сразу скопируйте строку <code>sk-or-v1-...</code>.' },
       { t: 'Включите OpenRouter Free', d: 'В Настройках SHUKABASE откройте вкладку «OpenRouter Free», вставьте ключ и выберите <strong>GLM 5.3</strong> или <strong>Gemma 4 31B</strong>.' },
     ],
     stepsEn: [
       { t: 'Sign in to OpenRouter', d: 'Visit <a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">openrouter.ai/keys</a> — no card required.' },
-      { t: 'Create an API Key', d: 'Click “Create Key” and copy the <code>sk-or-...</code> key.' },
+      { t: 'Create an API Key', d: 'Click “Create API Key”, name it, and immediately copy your <code>sk-or-v1-...</code> key.' },
       { t: 'Enable OpenRouter Free', d: 'In SHUKABASE Settings → OpenRouter Free, paste your key and select <strong>GLM 5.3</strong> or <strong>Gemma 4 31B</strong>.' },
     ],
     tipRu: 'В автоматической проверке ссылок модель GLM 5.3 сама запрашивала дополнительные стихи из «Шримад-Бхагаватам» и «Чайтанья-чаритамриты». Пожалуйста, сверяйте ответы с первоисточниками одним кликом.',
     tipEn: 'In our automated citation checks, GLM 5.3 autonomously fetched follow-up verses from Srimad-Bhagavatam and Caitanya-caritamrta. Always verify answers against the linked verses.',
+    videoRu: { src: 'assets/guides/guide_openrouter_ru.mp4', poster: 'assets/guides/openrouter_ru_1.webp', dur: '0:52' },
+    videoEn: { src: 'assets/guides/guide_openrouter_en.mp4', poster: 'assets/guides/openrouter_en_1.webp', dur: '0:47' },
+    shotsRu: [
+      { src: 'assets/guides/openrouter_ru_1.webp', cap: '1. Откройте openrouter.ai и нажмите «Get API key»' },
+      { src: 'assets/guides/openrouter_ru_2.webp', cap: '2. В «Keys» создайте ключ и сразу скопируйте его' },
+      { src: 'assets/guides/openrouter_ru_3.webp', cap: '3. В SHUKABASE: Настройки → OpenRouter Free → Сохранить' },
+    ],
+    shotsEn: [
+      { src: 'assets/guides/openrouter_en_1.webp', cap: '1. Open openrouter.ai and click Get API key' },
+      { src: 'assets/guides/openrouter_en_2.webp', cap: '2. Under Keys, click Create API Key and copy it right away' },
+      { src: 'assets/guides/openrouter_en_3.webp', cap: '3. In SHUKABASE: Settings → OpenRouter Free → Save' },
+    ],
   },
 ];
 
@@ -337,6 +368,50 @@ function renderGuide() {
 
   const cur = PROVIDERS.find((p) => p.id === activeProvider) || PROVIDERS[0];
   const steps = lang === 'ru' ? cur.stepsRu : cur.stepsEn;
+  const video = lang === 'ru' ? cur.videoRu : cur.videoEn;
+  const shots = lang === 'ru' ? cur.shotsRu : cur.shotsEn;
+  const videoTitle = lang === 'ru' ? 'Видеоинструкция с озвучкой и субтитрами' : 'Voiced video walkthrough with subtitles';
+  const shotsLabel = lang === 'ru' ? 'Пошаговые скриншоты (нажмите, чтобы увеличить)' : 'Step-by-step annotated screenshots (click to zoom)';
+
+  const mediaHtml = video || shots
+    ? `
+    <div class="guide-media">
+      ${
+        video
+          ? `
+      <div class="guide-video-card">
+        <div class="guide-video-card__label">
+          <span>${videoTitle}</span>
+          <span>${video.dur}</span>
+        </div>
+        <video class="guide-video" controls preload="metadata" playsinline poster="${video.poster}">
+          <source src="${video.src}" type="video/mp4" />
+        </video>
+      </div>`
+          : ''
+      }
+      ${
+        shots && shots.length
+          ? `
+      <details class="guide-shots">
+        <summary class="guide-shots__summary">${shotsLabel}</summary>
+        <div class="guide-shots__grid">
+          ${shots
+            .map(
+              (sh) => `
+          <figure class="guide-shot">
+            <img src="${sh.src}" alt="${sh.cap}" width="1280" height="636" loading="lazy" data-lightbox="${sh.cap}" />
+            <figcaption>${sh.cap}</figcaption>
+          </figure>`
+            )
+            .join('')}
+        </div>
+      </details>`
+          : ''
+      }
+    </div>`
+    : '';
+
   panelEl.innerHTML = `
     <p class="guide-panel__meta">${lang === 'ru' ? cur.metaRu : cur.metaEn}</p>
     <ol class="steps">
@@ -350,9 +425,47 @@ function renderGuide() {
         )
         .join('')}
     </ol>
+    ${mediaHtml}
     <p class="guide-panel__tip">${lang === 'ru' ? cur.tipRu : cur.tipEn}</p>
   `;
 }
+
+// Lightweight click-to-zoom lightbox for annotated guide screenshots
+(function setupLightbox() {
+  const lb = document.createElement('div');
+  lb.className = 'lightbox';
+  lb.hidden = true;
+  lb.setAttribute('role', 'dialog');
+  lb.setAttribute('aria-modal', 'true');
+  lb.innerHTML = `
+    <button type="button" class="lightbox__close" aria-label="Close">×</button>
+    <img class="lightbox__img" alt="" />
+    <p class="lightbox__caption"></p>
+  `;
+  document.body.appendChild(lb);
+
+  const imgEl = lb.querySelector('.lightbox__img');
+  const capEl = lb.querySelector('.lightbox__caption');
+  const close = () => {
+    lb.hidden = true;
+    imgEl.removeAttribute('src');
+  };
+
+  lb.addEventListener('click', (e) => {
+    if (e.target === lb || e.target.closest('.lightbox__close')) close();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !lb.hidden) close();
+  });
+  document.addEventListener('click', (e) => {
+    const target = e.target.closest('img[data-lightbox]');
+    if (!target) return;
+    imgEl.src = target.getAttribute('src') || '';
+    imgEl.alt = target.getAttribute('alt') || '';
+    capEl.textContent = target.getAttribute('data-lightbox') || target.getAttribute('alt') || '';
+    lb.hidden = false;
+  });
+})();
 
 function renderFaq() {
   const tabsEl = document.getElementById('faqTabs');
