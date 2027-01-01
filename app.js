@@ -159,15 +159,15 @@ const PROVIDERS = [
     id: 'ru_proxy',
     tabRu: 'Россия без VPN (ProxyAPI)',
     tabEn: 'Russia without VPN (ProxyAPI)',
-    metaRu: 'Работает напрямую из РФ без VPN · Оплата картой РФ или по СБП · Один вопрос стоит копейки',
+    metaRu: 'Работает напрямую из РФ без VPN · Оплата картой РФ или по СБП · Пополнение от 200 ₽, без подписки',
     metaEn: 'Works directly from Russia without VPN · Local RUB cards & SBP · Pay-as-you-go',
     stepsRu: [
-      { t: 'Откройте ProxyAPI', d: 'Зарегистрируйтесь на <a href="https://proxyapi.ru" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> и пополните баланс на любую небольшую сумму (например, 100–200 ₽ хватит на сотни вопросов).' },
+      { t: 'Откройте ProxyAPI', d: 'Зарегистрируйтесь на <a href="https://proxyapi.ru" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> и пополните баланс (минимальная сумма пополнения — 200 ₽). По нашему замеру один вопрос стоит от ~1 ₽ на Gemini 3.5 Flash-Lite до ~10 ₽ на Gemini 3.8 Flash, то есть 200 ₽ — это примерно 20 вопросов к Gemini 3.8 Flash или около 180 к Gemini 3.5 Flash-Lite.' },
       { t: 'Создайте API-ключ', d: 'В личном кабинете откройте раздел «API ключи», нажмите «Создать ключ» и скопируйте его.' },
       { t: 'Вставьте ключ в SHUKABASE', d: 'Откройте Настройки → вкладка «ProxyAPI», вставьте ключ и выберите <strong>gemini-3.8-flash</strong> (глубокий разбор) или <strong>gemini-3.5-flash-lite</strong> (быстрые ответы).' },
     ],
     stepsEn: [
-      { t: 'Open ProxyAPI', d: 'Create an account at <a href="https://proxyapi.ru" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> and top up a small amount.' },
+      { t: 'Open ProxyAPI', d: 'Create an account at <a href="https://proxyapi.ru" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> and top up your balance (the minimum top-up is 200 ₽). In our measurements one question costs from about 1 ₽ on Gemini 3.5 Flash-Lite to about 10 ₽ on Gemini 3.8 Flash.' },
       { t: 'Generate an API Key', d: 'In your dashboard open API Keys, create a key, and copy it.' },
       { t: 'Paste into SHUKABASE', d: 'Open Settings → ProxyAPI tab, paste the key, and choose <strong>gemini-3.8-flash</strong> or <strong>gemini-3.5-flash-lite</strong>.' },
     ],
