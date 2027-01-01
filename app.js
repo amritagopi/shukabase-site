@@ -22,7 +22,7 @@ const I18N = {
     ctaWeb: 'Открыть веб-версию',
     ctaDesktop: 'Скачать для Windows',
     heroNote:
-      'Без регистрации и подписок. История чатов и ключ хранятся только на вашем устройстве; текст запроса передаётся поисковому серверу библиотеки и выбранному вами ИИ-провайдеру.',
+      'Бесплатно, без регистрации и подписок.',
     formatsTitle: 'Два формата на одной базе знаний',
     formatsDesc:
       'Выбирайте то, что удобнее сегодня: быстрая веб-версия с телефона или полностью автономная библиотека на компьютере.',
@@ -87,7 +87,7 @@ const I18N = {
     ctaWeb: 'Open Web App',
     ctaDesktop: 'Download for Windows',
     heroNote:
-      'No registration or subscriptions. Your chats and API key stay on your device; queries are sent to our library search server and the AI provider you choose.',
+      'Free — no registration or subscriptions.',
     formatsTitle: 'Two Formats, One Unified Library',
     formatsDesc:
       'Use whichever fits your day: an instant web app on phone and desktop, or a fully offline Windows application.',
