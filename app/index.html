@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <link rel="icon" type="image/x-icon" href="/shukabase-site/app/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/shukabase-site/app/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/shukabase-site/app/logo192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/shukabase-site/app/logo512.png" />
+  <link rel="manifest" href="/shukabase-site/app/manifest.webmanifest" />
+  <title>SHUKABASE</title>
+  <script>
+    window.process = { env: {} };
+    window.onerror = function (message, source, lineno, colno, error) {
+      console.error("Global Error:", message, error);
+      const root = document.getElementById('root');
+      if (!root || root.hasChildNodes()) return false;
+
+      const panel = document.createElement('div');
+      panel.style.cssText = 'color:#ff5555;background:#0f172a;padding:20px;font-family:monospace;height:100vh;overflow:auto';
+      const heading = document.createElement('h1');
+      heading.style.cssText = 'font-size:24px;margin-bottom:20px';
+      heading.textContent = 'Startup Error';
+      const details = document.createElement('p');
+      details.style.cssText = 'margin-bottom:10px;color:#fff';
+      details.textContent = String(message);
+      const location = document.createElement('p');
+      location.style.cssText = 'color:#888;font-size:12px';
+      location.textContent = `${source}:${lineno}`;
+      const stack = document.createElement('pre');
+      stack.style.cssText = 'background:#1e293b;padding:15px;border-radius:8px;margin-top:20px;overflow-x:auto';
+      stack.textContent = error ? error.stack : 'No stack trace';
+      panel.append(heading, details, location, stack);
+      root.appendChild(panel);
+      return false;
+    };
+  </script>
+  <script type="module" crossorigin src="/shukabase-site/app/assets/index-EFsxFqMz.js"></script>
+  <link rel="stylesheet" crossorigin href="/shukabase-site/app/assets/index-Cr2UozBI.css">
+</head>
+
+<body>
+  <div id="root"></div>
+</body>
+
+</html>
