@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Руководство пользователя — SHUKABASE AI</title>
+  <meta name="description" content="Подробное и простое руководство пользователя SHUKABASE AI: быстрый поиск без ключей, карта экрана, подключение ИИ за 3 шага и 14 инструментов Студии." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container--wide header__inner">
+      <a class="brand" href="index.html">
+        <span>SHUKABASE</span>
+        <span class="brand__tag">AI</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="index.html#formats" data-i18n="navFormats">Форматы</a>
+        <a class="nav__link" href="index.html#studio" data-i18n="navStudio">Студия</a>
+        <a class="nav__link" href="guide.html" data-i18n="navFullGuide">Руководство</a>
+        <a class="nav__link" href="index.html#faq" data-i18n="navFaq">FAQ</a>
+        <a class="nav__link" href="index.html#support" data-i18n="navSupport">Поддержать</a>
+      </nav>
+      <div class="header__controls">
+        <button class="pill-btn" id="langToggle" type="button" aria-label="Switch language">EN</button>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Переключить тему" data-i18n="themeDark">Тёмная</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="doc-body">
+    <!-- RUSSIAN GUIDE -->
+    <article class="doc-narrow" data-lang="ru">
+      <div class="doc-hero">
+        <a class="doc-hero__back" href="index.html">← На главную SHUKABASE AI</a>
+        <p class="hero__eyebrow">Спокойное руководство без айтишного жаргона</p>
+        <h1 class="hero__title">Руководство пользователя SHUKABASE AI</h1>
+        <p class="hero__lead">Как без спешки начать читать книги, находить нужные стихи без ключей и интернета, подключить ИИ-помощника за 2–3 минуты и пользоваться 14 инструментами Студии.</p>
+      </div>
+
+      <div class="doc-callout">
+        <strong>Главное за 10 секунд:</strong> SHUKABASE AI — бесплатная библиотека книг Его Божественной Милости А. Ч. Бхактиведанты Свами Шрилы Прабхупады с быстрым поиском и ИИ-помощником. Читать книги и искать стихи можно <strong>сразу, без регистрации и без каких-либо ключей</strong>. ИИ-помощник подключается по желанию за 2–3 минуты.
+      </div>
+
+      <nav class="doc-toc" aria-label="Оглавление руководства">
+        <a href="#ru-what">1. Что это такое</a>
+        <a href="#ru-start">2. Первый запуск</a>
+        <a href="#ru-map">3. Карта экрана</a>
+        <a href="#ru-steps">4. ИИ за 3 шага</a>
+        <a href="#ru-studio">5. 14 инструментов</a>
+        <a href="#ru-habits">6. 5 привычек</a>
+      </nav>
+
+      <section class="doc-section" id="ru-what">
+        <h2>1. Что такое SHUKABASE AI простыми словами</h2>
+        <p>SHUKABASE AI создан для тех, кто изучает Бхагавад-гиту, Шримад-Бхагаватам, Шри Чайтанья-чаритамриту и другие книги гаудия-вайшнавской традиции. Приложение помогает быстро находить нужные стихи, сравнивать пословные переводы, готовиться к беседам и проверять цитаты прямо по первоисточникам.</p>
+
+        <div class="doc-table-wrap">
+          <table class="doc-table">
+            <thead>
+              <tr>
+                <th>Что вам важно</th>
+                <th>Веб-версия (в браузере)</th>
+                <th>Настольное приложение (Windows)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Нужно ли устанавливать</td>
+                <td>Нет, открывается по ссылке на телефоне или компьютере</td>
+                <td>Устанавливается один раз (через Microsoft Store или установщик)</td>
+              </tr>
+              <tr>
+                <td>Работа без интернета</td>
+                <td>Нужен интернет</td>
+                <td>Библиотека и умный поиск работают <strong>полностью офлайн</strong></td>
+              </tr>
+              <tr>
+                <td>Где хранятся чаты и ключи</td>
+                <td>Только в вашем браузере</td>
+                <td>Только в папке на вашем компьютере</td>
+              </tr>
+              <tr>
+                <td>Подходит для телефона</td>
+                <td>Да (можно добавить на главный экран)</td>
+                <td>Для компьютеров и ноутбуков на Windows</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Вся библиотека (более 40 000 разделов и стихов на русском и английском языках) делится на два прозрачных уровня:</p>
+        <ul>
+          <li><strong>Канон</strong> — книги, переводы и комментарии Шрилы Прабхупады (Бхагавад-гита как она есть, Шримад-Бхагаватам, Шри Чайтанья-чаритамрита, Нектар преданности, Нектар наставлений, Шри Ишопанишад, Источник вечного наслаждения, Учение Господа Чайтаньи, Наука самоосознания, Молитвы царицы Кунти и др.). У них всегда главный приоритет.</li>
+          <li><strong>Учебное пособие</strong> — вспомогательные материалы и курсы (Курс «Ученик в ИСККОН», пособия Бхакти-шастри и Бхакти-правеша, труды ачарьев и учебные обзоры). Они всегда подписаны отдельной меткой и никогда не ставятся выше прямого слова Шрилы Прабхупады.</li>
+        </ul>
+      </section>
+
+      <section class="doc-section" id="ru-start">
+        <h2>2. Первый запуск: с чего начать, если вы не дружите с техникой</h2>
+        <p>При первом открытии приложение предложит выбрать режим работы. Выбор всегда можно поменять позже в Настройках.</p>
+        <ol>
+          <li><strong>Если хотите просто читать и искать без настроек</strong> — выберите <strong>«Только библиотека и поиск (без ключа)»</strong> и нажмите «Начать работу».</li>
+          <li><strong>Если хотите сразу общаться с ИИ-помощником</strong> — выберите подходящий способ подключения (для России без VPN лучше всего подходит <strong>ProxyAPI</strong>; за пределами РФ или с VPN — бесплатный <strong>Google AI Studio</strong> или <strong>OpenRouter Free</strong>), вставьте ключ и нажмите «Начать работу».</li>
+        </ol>
+
+        <h3>Как искать по книгам без ИИ и без ключей</h3>
+        <ol>
+          <li>В правой колонке экрана переключитесь на вкладку <strong>«Быстрый поиск»</strong>.</li>
+          <li>Введите запрос в строку поиска. Поиск понимает три формата:
+            <ul>
+              <li><strong>Точную ссылку на стих:</strong> например, <code>БГ 2.13</code>, <code>ШБ 1.8.25</code>, <code>ЧЧ Ади 1.35</code>, <code>НН 2</code>, <code>Ишо 1</code>.</li>
+              <li><strong>Философский термин на санскрите или русском:</strong> например, <code>атьяхара</code>, <code>шакти-паринама-вада</code>, <code>вапух</code>, <code>санга</code>.</li>
+              <li><strong>Вопрос обычными словами:</strong> например, «как обуздать беспокойный ум» или «качества чистого преданного».</li>
+            </ul>
+          </li>
+          <li>Нажмите на любой найденный результат — откроется читалка с деванагари, транслитерацией, пословным переводом, литературным переводом и полным комментарием Шрилы Прабхупады.</li>
+        </ol>
+      </section>
+
+      <section class="doc-section" id="ru-map">
+        <h2>3. Короткая карта экрана</h2>
+        <ul>
+          <li><strong>Верхняя панель:</strong> кнопка <strong>Инструменты</strong> (14 помощников Студии), переключатель <strong>RU / EN</strong>, значок <strong>Луна / Солнце</strong> (дневная тема «Тёплая бумага» и спокойная «Вечерняя библиотека») и <strong>Настройки</strong> (шестерёнка).</li>
+          <li><strong>Левая панель (История):</strong> кнопка <strong>«Новый чат»</strong> (начинайте каждую новую тему с нового чата) и список прошлых бесед с меню «Переименовать», «Экспортировать» и «Удалить».</li>
+          <li><strong>Центр (Чат с SHUKA):</strong> на пустом экране есть 4 готовых примера вопросов; во время ответа показан шаг поиска и кнопка «Стоп»; внутри ответа встречаются кликабельные бейджи цитат.</li>
+          <li><strong>Правая панель:</strong> вкладка <strong>«Источники»</strong> (все отрывки из текущего ответа с меткой «Канон» или «Учебное пособие» и кнопкой «Читать в книге») и вкладка <strong>«Быстрый поиск»</strong> (самостоятельный поиск без ИИ).</li>
+          <li><strong>Окно читалки:</strong> в правом верхнем углу кнопки <strong>«−» и «+»</strong> увеличивают шрифт от 14 до 28 пунктов для комфортного чтения.</li>
+        </ul>
+      </section>
+
+      <section class="doc-section" id="ru-steps">
+        <h2>4. Инструкция «3 шага»: как подключить ИИ-помощника</h2>
+        <div class="doc-quote">
+          <strong>Что такое «API-ключ» простыми словами?</strong> Представьте, что SHUKABASE AI — бесплатная библиотека и рабочий стол у вас дома, а API-ключ — ваш личный читательский пропуск к нейросети. Вы подключаете нейросеть напрямую, ключ хранится только на вашем устройстве, и получить его нужно один раз.
+        </div>
+
+        <h3>Вариант 1. Для России без VPN — ProxyAPI (карта РФ / СБП)</h3>
+        <ol>
+          <li>Зарегистрируйтесь на <a href="https://proxyapi.ru/models/google" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> по электронной почте.</li>
+          <li>Пополните баланс на небольшую сумму (100–200 ₽ хватит надолго — оплата только за реальные вопросы, без подписки) и создайте API-ключ.</li>
+          <li>Откройте в SHUKABASE AI <strong>Настройки → вкладка «ProxyAPI (РФ)»</strong>, вставьте ключ, выберите <strong>Gemini 3.8 Flash</strong> и нажмите «Сохранить».</li>
+        </ol>
+
+        <h3>Вариант 2. Бесплатно — Google AI Studio (вне РФ или с VPN)</h3>
+        <ol>
+          <li>Откройте <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com</a> под обычным аккаунтом Google.</li>
+          <li>Нажмите <strong>Get API key → Create API key</strong> и скопируйте строку (начинается с <code>AIzaSy...</code>).</li>
+          <li>Откройте <strong>Настройки → вкладка «Google AI Studio (Free)»</strong>, вставьте ключ, оставьте <strong>Gemini 3.8 Flash</strong> и нажмите «Сохранить».</li>
+        </ol>
+
+        <h3>Вариант 3. Бесплатно — OpenRouter Free (0 ₽)</h3>
+        <ol>
+          <li>Зарегистрируйтесь на <a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">openrouter.ai</a> (карта не нужна).</li>
+          <li>Откройте <strong>Keys → Create Key</strong> и скопируйте ключ (<code>sk-or-v1-...</code>).</li>
+          <li>Откройте <strong>Настройки → вкладка «OpenRouter Free»</strong>, вставьте ключ, выберите <strong>GLM 5.3</strong> и нажмите «Сохранить».</li>
+        </ol>
+
+        <h3>Какую модель выбрать, если глаза разбегаются</h3>
+        <ul>
+          <li><strong>Gemini 3.8 Flash</strong> — лучший универсальный выбор: глубокая, аккуратная, безупречно держит цитаты и сиддханту.</li>
+          <li><strong>Gemini 3.5 Flash Lite</strong> — если нужен максимально быстрый короткий ответ за пару секунд.</li>
+          <li><strong>GLM 5.3 (Free)</strong> — сильная бесплатная модель для глубокого разбора сложных философских тем.</li>
+        </ul>
+      </section>
+
+      <section class="doc-section" id="ru-studio">
+        <h2>5. Студия из 14 инструментов</h2>
+        <h3>Академия (глубокое изучение писаний)</h3>
+        <ul>
+          <li><strong>Детектив аналогий</strong> — находит яркие аналогии и примеры из книг Шрилы Прабхупады по заданной теме и объясняет их со ссылками.</li>
+          <li><strong>Сиддханта чек</strong> — проверяет любое утверждение <strong>строго по канону Шрилы Прабхупады</strong> (учебные пособия в этом режиме отключаются).</li>
+          <li><strong>Лингвистический микроскоп</strong> — делает прямой поиск по пословным переводам и показывает, как санскритское слово переводится в разных стихах.</li>
+          <li><strong>Хронолог лил</strong> — выстраивает последовательность событий для выбранной личности или эпизода с точными цитатами.</li>
+        </ul>
+
+        <h3>Проповедь (лекции и диалоги)</h3>
+        <ul>
+          <li><strong>Архитектор выступления</strong> — собирает понятный план лекции под конкретную аудиторию с опорой на стихи.</li>
+          <li><strong>Наука и шастра</strong> — разбирает тему на стыке науки и писаний, чётко отделяя прямое слово шастр от научных гипотез.</li>
+          <li><strong>Тренер дебатов</strong> — готовит спокойный, уважительный и аргументированный ответ без сарказма и высокомерия.</li>
+          <li><strong>Видение шастры</strong> — собирает только реально описанные в книгах подробности сцены или образа.</li>
+        </ul>
+
+        <h3>Творчество</h3>
+        <ul>
+          <li><strong>История для детей</strong> — бережно пересказывает эпизод под выбранный возраст ребёнка, сохраняя смысл.</li>
+          <li><strong>Драматург лил</strong> — помогает набросать короткую сценку для праздника, отделяя цитаты от сценических связок.</li>
+        </ul>
+
+        <h3>Садхана (личная практика)</h3>
+        <ul>
+          <li><strong>Духовная первая помощь</strong> — спокойное размышление с опорой на книги в трудный момент и один посильный шаг.</li>
+          <li><strong>Планировщик садханы</strong> — реалистичный и бережный распорядок практики с учётом здоровья, семьи и работы.</li>
+          <li><strong>Помощник для подношения</strong> — подбирает стихи и структуру (например, на Вьяса-пуджу), оставляя пустые места для ваших живых слов от сердца.</li>
+          <li><strong>Разбор дхармы</strong> — помогает взвешенно рассмотреть жизненную дилемму через принципы шастр и вовремя напоминает посоветоваться со старшими.</li>
+        </ul>
+      </section>
+
+      <section class="doc-section" id="ru-habits">
+        <h2>6. Пять полезных привычек при работе с SHUKABASE AI</h2>
+        <ol>
+          <li><strong>Всегда нажимайте на цитаты.</strong> Живое понимание приходит, когда вы открываете сам стих и читаете абзац комментария Шрилы Прабхупады целиком.</li>
+          <li><strong>Новая тема — новый чат.</strong> Нажимайте «Новый чат» слева при переходе к другой теме — ответы будут точнее.</li>
+          <li><strong>Спрашивайте по-русски даже о редких темах.</strong> Поиск работает одновременно по русской и английской базе.</li>
+          <li><strong>Берегите глаза и внимание.</strong> Используйте «Тёплую бумагу», крупный шрифт и офлайн-режим чтения.</li>
+          <li><strong>Не пугайтесь ошибок лимита на бесплатных серверах.</strong> Подождите минуту или выберите другую модель — а «Быстрый поиск» справа работает всегда и без лимитов.</li>
+        </ol>
+      </section>
+    </article>
+
+    <!-- ENGLISH GUIDE -->
+    <article class="doc-narrow" data-lang="en" hidden>
+      <div class="doc-hero">
+        <a class="doc-hero__back" href="index.html">← Back to SHUKABASE AI</a>
+        <p class="hero__eyebrow">Plain-language handbook</p>
+        <h1 class="hero__title">SHUKABASE AI User Guide</h1>
+        <p class="hero__lead">Start reading and searching 40,000+ sections right away with no keys, connect an AI provider in 3 steps, and explore all 14 Studio tools.</p>
+      </div>
+
+      <div class="doc-callout">
+        <strong>In 10 seconds:</strong> SHUKABASE AI is a free library of His Divine Grace A. C. Bhaktivedanta Swami Prabhupada’s books with fast hybrid search and an optional siddhanta-faithful AI study companion. Reading and searching work <strong>immediately with zero registration and no API key</strong>.
+      </div>
+
+      <section class="doc-section">
+        <h2>1. Web App vs. Windows Desktop</h2>
+        <div class="doc-table-wrap">
+          <table class="doc-table">
+            <thead>
+              <tr>
+                <th>What matters to you</th>
+                <th>Web App (Browser / PWA)</th>
+                <th>Desktop App (Windows)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Installation</td>
+                <td>None — opens instantly on phone or desktop</td>
+                <td>One-time install (Microsoft Store or installer)</td>
+              </tr>
+              <tr>
+                <td>Offline use</td>
+                <td>Requires internet</td>
+                <td>Full library &amp; semantic search work <strong>100% offline</strong></td>
+              </tr>
+              <tr>
+                <td>Where chats &amp; keys live</td>
+                <td>Strictly in your browser</td>
+                <td>Strictly in a local folder on your PC</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Every search result clearly labels its source tier: <strong>Primary Canon (Tier 1)</strong> for Srila Prabhupada’s books and purports, and <strong>Study Guide (Tier 2)</strong> for ISKCON courses and acarya works.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>2. Searching Without AI or Keys</h2>
+        <ol>
+          <li>Open the <strong>Quick Search</strong> tab in the right sidebar.</li>
+          <li>Search by exact verse (<code>BG 2.13</code>, <code>SB 1.8.25</code>, <code>CC Adi 1.35</code>), Sanskrit term (<code>atyahara</code>, <code>sakti-parinama-vada</code>), or a plain-language question.</li>
+          <li>Click any hit to open the full reader with Devanagari, transliteration, word-for-word synonyms, translation, and purport. Use <strong>− / +</strong> to adjust font size (14–28 pt).</li>
+        </ol>
+      </section>
+
+      <section class="doc-section">
+        <h2>3. Connecting AI in 3 Steps</h2>
+        <div class="doc-quote">
+          <strong>What is an API key?</strong> Think of SHUKABASE AI as your free home study desk, and an API key as your personal library pass to an AI provider. You set it up once in Settings and it stays strictly on your own device.
+        </div>
+        <ul>
+          <li><strong>Google AI Studio (Free):</strong> open <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/apikey</a>, create a key, paste it into Settings → Gemini API, and keep <strong>Gemini 3.8 Flash</strong>.</li>
+          <li><strong>OpenRouter Free ($0):</strong> create a key at <a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">openrouter.ai/keys</a>, paste it into Settings → OpenRouter Free, and pick <strong>GLM 5.3</strong>.</li>
+          <li><strong>ProxyAPI (Russia without VPN):</strong> top up a small pay-as-you-go balance at <a href="https://proxyapi.ru/models/google" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> and paste your key into Settings → ProxyAPI.</li>
+        </ul>
+      </section>
+
+      <section class="doc-section">
+        <h2>4. Five Good Study Habits</h2>
+        <ol>
+          <li><strong>Always click the verse badges.</strong> Real depth comes from reading the full verse and Srila Prabhupada’s purport in context.</li>
+          <li><strong>Start a New Chat for each new topic</strong> so the assistant stays sharp and focused.</li>
+          <li><strong>Use Siddhanta Check</strong> when you want strict Tier 1 canonical verification only.</li>
+          <li><strong>Export important outlines</strong> from the left history menu whenever you want to print or archive notes.</li>
+          <li><strong>Remember Quick Search has no rate limits</strong> — even if a free AI endpoint is busy, the full library and hybrid search remain instant.</li>
+        </ol>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container--wide footer__inner">
+      <div>
+        <strong>SHUKABASE AI</strong> · <span data-i18n="footerTag">Библиотека книг Шрилы Прабхупады</span>
+      </div>
+      <div class="footer__links">
+        <a href="index.html">Главная</a>
+        <a href="privacy.html" data-i18n="footerPrivacy">Конфиденциальность</a>
+        <a href="mailto:anna.chemeris.bvg@gmail.com">anna.chemeris.bvg@gmail.com</a>
+        <a href="https://web.tribute.tg/d/XWN" target="_blank" rel="noopener noreferrer">Tribute</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

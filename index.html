@@ -22,7 +22,8 @@
       <nav class="nav" aria-label="Основная навигация">
         <a class="nav__link" href="#formats" data-i18n="navFormats">Форматы</a>
         <a class="nav__link" href="#studio" data-i18n="navStudio">Студия</a>
-        <a class="nav__link" href="#guide" data-i18n="navGuide">Запуск за 3 шага</a>
+        <a class="nav__link" href="guide.html" data-i18n="navFullGuide">Руководство</a>
+        <a class="nav__link" href="#faq" data-i18n="navFaq">FAQ</a>
         <a class="nav__link" href="#support" data-i18n="navSupport">Поддержать</a>
       </nav>
       <div class="header__controls">
@@ -43,7 +44,10 @@
           </p>
           <div class="hero__actions">
             <a class="btn btn--primary" id="webAppLink" href="https://amritagopi.github.io/SHUKABASE/" target="_blank" rel="noopener noreferrer" data-i18n="ctaWeb">Открыть веб-версию</a>
-            <a class="btn btn--secondary" href="https://github.com/amritagopi/SHUKABASE/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="ctaDesktop">Скачать для Windows</a>
+            <a class="btn btn--secondary" href="https://github.com/amritagopi/SHUKABASE/releases/latest" target="_blank" rel="noopener noreferrer">
+              <svg class="btn__icon" width="16" height="16" viewBox="0 0 221 221" aria-hidden="true"><path d="M104.868 104.868H0V0h104.868z" fill="#f35325"/><path d="M220.654 104.868H115.787V0h104.867z" fill="#81bc06"/><path d="M104.865 220.695H0V115.828h104.865z" fill="#05a6f0"/><path d="M220.654 220.695H115.787V115.828h104.867z" fill="#ffba08"/></svg>
+              <span data-i18n="ctaDesktop">Скачать для Windows</span>
+            </a>
           </div>
           <p class="hero__note" data-i18n="heroNote">
             Без регистрации, без подписок и без передачи ваших диалогов на чужие серверы. Чтение книг и гибридный поиск работают сразу и бесплатно.
@@ -89,7 +93,10 @@
               <li data-i18n="deskPoint4">Идеально для глубокой подготовки к лекциям, курсам Бхакти-шастри и Бхакти-вайбхава.</li>
             </ul>
             <div class="format-card__footer">
-              <a class="btn btn--secondary" href="https://github.com/amritagopi/SHUKABASE/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="ctaDesktop">Скачать для Windows</a>
+              <a class="btn btn--secondary" href="https://github.com/amritagopi/SHUKABASE/releases/latest" target="_blank" rel="noopener noreferrer">
+              <svg class="btn__icon" width="16" height="16" viewBox="0 0 221 221" aria-hidden="true"><path d="M104.868 104.868H0V0h104.868z" fill="#f35325"/><path d="M220.654 104.868H115.787V0h104.867z" fill="#81bc06"/><path d="M104.865 220.695H0V115.828h104.865z" fill="#05a6f0"/><path d="M220.654 220.695H115.787V115.828h104.867z" fill="#ffba08"/></svg>
+              <span data-i18n="ctaDesktop">Скачать для Windows</span>
+            </a>
             </div>
           </article>
         </div>
@@ -136,14 +143,31 @@
 
         <div class="tabs" role="tablist" aria-label="Выбор провайдера ИИ" id="providerTabs"></div>
         <div class="guide-panel" id="guidePanel"></div>
+        <div class="guide-footer-cta">
+          <p class="hero__note" data-i18n="guideFullNote">Нужна подробная карта экрана, советы новичкам и разбор всех 14 инструментов простыми словами?</p>
+          <a class="btn btn--secondary" href="guide.html" data-i18n="guideFullBtn">Открыть полное руководство</a>
+        </div>
       </div>
     </section>
 
-    <section class="section" id="support">
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" data-i18n="faqTitle">Частые вопросы (FAQ)</h2>
+          <p class="section__desc" data-i18n="faqDesc">
+            Честные ответы с двух позиций — начинающего читателя и старшего преданного: о сиддханте, проверке цитат, приватности, работе без интернета и в России без VPN.
+          </p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Категории частых вопросов" id="faqTabs"></div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="support">
       <div class="container">
         <div class="support__grid">
           <div class="support__cover">
-            <img src="assets/tribute-cover.webp" alt="Раскрытая книга священных писаний с Маха-мантрой на деванагари в тёплом свете лампады" width="1344" height="756" loading="lazy" />
+            <img src="assets/tribute-cover.webp?v=2" alt="Акварельная иллюстрация: латунная лампада, гирлянда бархатцев, стопка священных томов, перевязанных шёлковой лентой, и веточка туласи в тёплом вечернем свете" width="1344" height="756" loading="lazy" />
           </div>
           <div class="support__body">
             <h2 class="section__title" data-i18n="supportTitle">Поддержать проект</h2>
@@ -169,13 +193,16 @@
         <strong>SHUKABASE AI</strong> · <span data-i18n="footerTag">Библиотека книг Шрилы Прабхупады</span>
       </div>
       <div class="footer__links">
+        <a href="guide.html" data-i18n="navFullGuide">Руководство</a>
+        <a href="privacy.html" data-i18n="footerPrivacy">Конфиденциальность</a>
         <a href="mailto:anna.chemeris.bvg@gmail.com">anna.chemeris.bvg@gmail.com</a>
         <a href="https://web.tribute.tg/d/XWN" target="_blank" rel="noopener noreferrer">Tribute</a>
-        <a href="https://github.com/amritagopi" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/amritagopi/SHUKABASE" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
   </footer>
 
+  <script src="faq.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>

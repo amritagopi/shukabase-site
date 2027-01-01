@@ -3,7 +3,15 @@ const I18N = {
     navFormats: 'Форматы',
     navStudio: 'Студия',
     navGuide: 'Запуск за 3 шага',
+    navFullGuide: 'Руководство',
+    navFaq: 'FAQ',
     navSupport: 'Поддержать',
+    footerPrivacy: 'Конфиденциальность',
+    guideFullNote: 'Нужна подробная карта экрана, советы новичкам и разбор всех 14 инструментов простыми словами?',
+    guideFullBtn: 'Открыть полное руководство',
+    faqTitle: 'Частые вопросы (FAQ)',
+    faqDesc:
+      'Честные ответы с двух позиций — начинающего читателя и старшего преданного: о сиддханте, проверке цитат, приватности, работе без интернета и в России без VPN.',
     themeDark: 'Тёмная',
     themeLight: 'Светлая',
     heroEyebrow: 'Некоммерческий подарок вайшнавскому сообществу',
@@ -59,7 +67,15 @@ const I18N = {
     navFormats: 'Formats',
     navStudio: 'Studio',
     navGuide: '3-Step Setup',
+    navFullGuide: 'User Guide',
+    navFaq: 'FAQ',
     navSupport: 'Support',
+    footerPrivacy: 'Privacy Policy',
+    guideFullNote: 'Looking for a plain-language screen map, tips for beginners, and a guide to all 14 Studio tools?',
+    guideFullBtn: 'Open Full User Guide',
+    faqTitle: 'Frequently Asked Questions',
+    faqDesc:
+      'Clear answers for both newcomers and senior devotees: siddhanta safeguards, verifiable citations, privacy, offline use, and access without VPN.',
     themeDark: 'Dark',
     themeLight: 'Light',
     heroEyebrow: 'A non-commercial gift to the Vaishnava community',
@@ -198,13 +214,17 @@ const PROVIDERS = [
   },
 ];
 
-let lang = 'ru';
+let lang = localStorage.getItem('shukabase_site_lang') || 'ru';
 let activeCat = 'all';
+let activeFaqCat = 'all';
 let activeProvider = 'ru_proxy';
-let theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+let theme =
+  localStorage.getItem('shukabase_site_theme') ||
+  (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 
 function applyTheme() {
   document.documentElement.setAttribute('data-theme', theme);
+  localStorage.setItem('shukabase_site_theme', theme);
   const btn = document.getElementById('themeToggle');
   if (btn) {
     btn.textContent = theme === 'dark' ? I18N[lang].themeLight : I18N[lang].themeDark;
@@ -213,17 +233,22 @@ function applyTheme() {
 
 function applyLang() {
   document.documentElement.lang = lang;
+  localStorage.setItem('shukabase_site_lang', lang);
   document.querySelectorAll('[data-i18n]').forEach((el) => {
     const key = el.getAttribute('data-i18n');
     if (key && I18N[lang][key]) {
       el.textContent = I18N[lang][key];
     }
   });
+  document.querySelectorAll('[data-lang]').forEach((el) => {
+    el.hidden = el.getAttribute('data-lang') !== lang;
+  });
   const langBtn = document.getElementById('langToggle');
   if (langBtn) langBtn.textContent = lang === 'ru' ? 'EN' : 'RU';
   applyTheme();
   renderStudio();
   renderGuide();
+  renderFaq();
 }
 
 function renderStudio() {
@@ -298,6 +323,38 @@ function renderGuide() {
     </ol>
     <p class="guide-panel__tip">${lang === 'ru' ? cur.tipRu : cur.tipEn}</p>
   `;
+}
+
+function renderFaq() {
+  const tabsEl = document.getElementById('faqTabs');
+  const listEl = document.getElementById('faqList');
+  if (!tabsEl || !listEl || typeof FAQ_CATEGORIES === 'undefined' || typeof FAQ_ITEMS === 'undefined') return;
+
+  tabsEl.innerHTML = '';
+  FAQ_CATEGORIES.forEach((cat) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.role = 'tab';
+    btn.className = 'tab';
+    btn.setAttribute('aria-selected', String(cat.id === activeFaqCat));
+    btn.textContent = lang === 'ru' ? cat.ru : cat.en;
+    btn.addEventListener('click', () => {
+      activeFaqCat = cat.id;
+      renderFaq();
+    });
+    tabsEl.appendChild(btn);
+  });
+
+  const visible = activeFaqCat === 'all' ? FAQ_ITEMS : FAQ_ITEMS.filter((item) => item.cat === activeFaqCat);
+  listEl.innerHTML = visible
+    .map(
+      (item, idx) => `
+      <details class="faq-item"${idx === 0 ? ' open' : ''}>
+        <summary class="faq-item__q">${lang === 'ru' ? item.qRu : item.qEn}</summary>
+        <div class="faq-item__a">${lang === 'ru' ? item.aRu : item.aEn}</div>
+      </details>`
+    )
+    .join('');
 }
 
 document.getElementById('langToggle')?.addEventListener('click', () => {
