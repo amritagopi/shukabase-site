@@ -175,7 +175,7 @@ const PROVIDERS = [
     ],
     tipRu: 'Удобный вариант для пользователей из России, которым нужен доступ без VPN и без зарубежных карт.',
     tipEn: 'Convenient for users in Russia who want direct access without VPN or foreign cards.',
-    videoRu: { src: 'assets/guides/guide_proxyapi_ru.mp4', poster: 'assets/guides/proxyapi_ru_1.webp', dur: '1:00' },
+    videoRu: { src: 'assets/guides/guide_proxyapi_ru.mp4', poster: 'assets/guides/proxyapi_ru_1.webp', dur: '1:07' },
     shotsRu: [
       { src: 'assets/guides/proxyapi_ru_1.webp', cap: '1. Откройте proxyapi.ru и нажмите «Получить API-ключ»' },
       { src: 'assets/guides/proxyapi_ru_2.webp', cap: '2. Раздел «Баланс» → СБП или карта РФ (от 200 ₽)' },
@@ -201,7 +201,7 @@ const PROVIDERS = [
     ],
     tipRu: 'Если у Gemini 3.8 Flash закончится бесплатный дневной лимит, приложение переключится на резервную бесплатную модель Gemma 4 31B и сообщит, какая модель ответила.',
     tipEn: 'If Gemini 3.8 Flash reaches its free daily cap, SHUKABASE AI falls back to Gemma 4 31B and tells you which model answered.',
-    videoRu: { src: 'assets/guides/guide_google_ru.mp4', poster: 'assets/guides/google_ru_1.webp', dur: '0:53' },
+    videoRu: { src: 'assets/guides/guide_google_ru.mp4', poster: 'assets/guides/google_ru_1.webp', dur: '0:55' },
     videoEn: { src: 'assets/guides/guide_google_en.mp4', poster: 'assets/guides/google_en_1.webp', dur: '0:51' },
     shotsRu: [
       { src: 'assets/guides/google_ru_1.webp', cap: '1. Откройте aistudio.google.com и войдите через Google' },
