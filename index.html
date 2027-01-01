@@ -2,7 +2,7 @@
 <html lang="ru" data-theme="light">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>SHUKABASE AI — Библиотека книг Шрилы Прабхупады с ИИ-ассистентом</title>
   <meta name="description" content="Бесплатная некоммерческая библиотека книг Шрилы Прабхупады с гибридным поиском и ИИ-ассистентом, строго следующим гаудия-вайшнавской сиддханте." />
   <meta property="og:title" content="SHUKABASE AI — Библиотека книг Шрилы Прабхупады" />
@@ -29,8 +29,20 @@
       <div class="header__controls">
         <button class="pill-btn" id="langToggle" type="button" aria-label="Switch language">EN</button>
         <button class="pill-btn" id="themeToggle" type="button" aria-label="Переключить тему" data-i18n="themeDark">Тёмная</button>
+        <button class="pill-btn menu-btn" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Меню">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
       </div>
     </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация" hidden>
+      <div class="container--wide mobile-nav__list">
+        <a class="mobile-nav__link" href="#formats" data-i18n="navFormats">Форматы</a>
+        <a class="mobile-nav__link" href="#studio" data-i18n="navStudio">Студия</a>
+        <a class="mobile-nav__link" href="guide.html" data-i18n="navFullGuide">Руководство</a>
+        <a class="mobile-nav__link" href="#faq" data-i18n="navFaq">FAQ</a>
+        <a class="mobile-nav__link" href="#support" data-i18n="navSupport">Поддержать</a>
+      </div>
+    </nav>
   </header>
 
   <main id="top">
@@ -167,7 +179,7 @@
       <div class="container">
         <div class="support__grid">
           <div class="support__cover">
-            <img src="assets/tribute-cover.webp?v=2" alt="Акварельная иллюстрация: латунная лампада, гирлянда бархатцев, стопка священных томов, перевязанных шёлковой лентой, и веточка туласи в тёплом вечернем свете" width="1344" height="756" loading="lazy" />
+            <img src="assets/tribute-cover.webp?v=2" alt="Акварельная иллюстрация: латунная лампада, гирлянда бархатцев, стопка священных томов, перевязанных шёлковой лентой, и веточка туласи в тёплом вечернем свете" width="1344" height="756" decoding="async" />
           </div>
           <div class="support__body">
             <h2 class="section__title" data-i18n="supportTitle">Поддержать проект</h2>

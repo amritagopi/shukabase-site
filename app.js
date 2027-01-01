@@ -367,4 +367,24 @@ document.getElementById('themeToggle')?.addEventListener('click', () => {
   applyTheme();
 });
 
+const menuToggle = document.getElementById('menuToggle');
+const mobileNav = document.getElementById('mobileNav');
+if (menuToggle && mobileNav) {
+  const closeMenu = () => {
+    mobileNav.hidden = true;
+    menuToggle.setAttribute('aria-expanded', 'false');
+  };
+  menuToggle.addEventListener('click', () => {
+    const opening = mobileNav.hidden;
+    mobileNav.hidden = !opening;
+    menuToggle.setAttribute('aria-expanded', String(opening));
+  });
+  mobileNav.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', closeMenu);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !mobileNav.hidden) closeMenu();
+  });
+}
+
 applyLang();
