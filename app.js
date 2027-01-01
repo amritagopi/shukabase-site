@@ -18,7 +18,7 @@ const I18N = {
     heroEyebrow: 'Некоммерческий подарок вайшнавскому сообществу',
     heroTitle: 'Библиотека книг Шрилы Прабхупады с ИИ-ассистентом',
     heroLead:
-      'Бхагавад-гита, Шримад-Бхагаватам, Чайтанья-чаритамрита, Нектар наставлений, Шри Ишопанишад и учебные курсы ИСККОН в единой базе. Задавайте философские вопросы обычным языком и получайте ответы с опорой на первоисточники и кликабельными ссылками прямо на стихи и комментарии.',
+      'Бхагавад-гита, Шримад-Бхагаватам, Чайтанья-чаритамрита, Нектар преданности, Нектар наставлений, Шри Ишопанишад и другие книги Шрилы Прабхупады в единой базе. Задавайте философские вопросы обычным языком и получайте ответы с опорой на первоисточники и кликабельными ссылками прямо на стихи и комментарии.',
     ctaWeb: 'Открыть веб-версию',
     ctaDesktop: 'Скачать для Windows',
     heroNote:
@@ -30,7 +30,7 @@ const I18N = {
     webTitle: 'Веб-версия',
     webPoint1: 'Открывается за секунду без установки, можно добавить на главный экран телефона.',
     webPoint2:
-      'Чтение более 40 000 разделов и умный поиск по смыслу, санскриту и точным стихам (БГ 2.13, ШБ 1.8.25) доступны сразу бесплатно.',
+      'Чтение более 36 500 разделов и умный поиск по смыслу, санскриту и точным стихам (БГ 2.13, ШБ 1.8.25) доступны сразу бесплатно.',
     webPoint3: 'История ваших чатов и личный API-ключ хранятся только локально в вашем браузере.',
     webPoint4: 'Открывается в России без VPN — и на телефоне, и на компьютере.',
     deskLabel: 'Автономно · Windows',
@@ -83,7 +83,7 @@ const I18N = {
     heroEyebrow: 'A non-commercial gift to the Vaishnava community',
     heroTitle: 'Srila Prabhupada’s Library with an AI Study Assistant',
     heroLead:
-      'Bhagavad-gita, Srimad-Bhagavatam, Caitanya-caritamrta, Nectar of Instruction, Sri Isopanisad, and ISKCON study guides unified in one fast library. Ask philosophical questions in natural language and receive source-grounded answers with clickable verse citations.',
+      'Bhagavad-gita, Srimad-Bhagavatam, Caitanya-caritamrta, Nectar of Devotion, Nectar of Instruction, Sri Isopanisad, and Srila Prabhupada’s other books unified in one fast library. Ask philosophical questions in natural language and receive source-grounded answers with clickable verse citations.',
     ctaWeb: 'Open Web App',
     ctaDesktop: 'Download for Windows',
     heroNote:
@@ -95,7 +95,7 @@ const I18N = {
     webTitle: 'Web App',
     webPoint1: 'Opens immediately with no installation and can be added to your phone home screen.',
     webPoint2:
-      'Read over 40,000 sections and search by meaning, Sanskrit terms, or exact verses (BG 2.13, SB 1.8.25) completely free.',
+      'Read over 36,500 sections and search by meaning, Sanskrit terms, or exact verses (BG 2.13, SB 1.8.25) completely free.',
     webPoint3: 'Your conversation history and personal API key remain stored strictly in your own browser.',
     webPoint4: 'Works in Russia without a VPN — on both phone and desktop.',
     deskLabel: 'Offline · Windows',
