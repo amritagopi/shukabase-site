@@ -8,6 +8,7 @@ const I18N = {
     navSupport: 'Поддержать',
     footerPrivacy: 'Конфиденциальность',
     footerHome: 'Главная',
+    footerDonate: 'Поблагодарить автора',
     guideFullNote: 'Нужна подробная карта экрана, советы новичкам и разбор всех 14 инструментов простыми словами?',
     guideFullBtn: 'Открыть полное руководство',
     faqTitle: 'Частые вопросы (FAQ)',
@@ -15,7 +16,7 @@ const I18N = {
       'Честные ответы с двух позиций — начинающего читателя и старшего преданного: о сиддханте, проверке цитат, приватности, работе без интернета и в России без VPN.',
     themeDark: 'Тёмная',
     themeLight: 'Светлая',
-    heroEyebrow: 'Некоммерческий подарок вайшнавскому сообществу',
+    heroEyebrow: 'Некоммерческий проект',
     heroTitle: 'Библиотека книг Шрилы Прабхупады с ИИ-ассистентом',
     heroLead:
       'Бхагавад-гита, Шримад-Бхагаватам, Чайтанья-чаритамрита, Нектар преданности, Нектар наставлений, Шри Ишопанишад и другие книги Шрилы Прабхупады в единой базе. Задавайте философские вопросы обычным языком и получайте ответы с опорой на первоисточники и кликабельными ссылками прямо на стихи и комментарии.',
@@ -60,8 +61,8 @@ const I18N = {
       'SHUKABASE AI — полностью некоммерческий проект, созданный из благодарности вайшнавскому сообществу. В приложении нет платных подписок, рекламы и скрытых ограничений.',
     supportP2:
       'Если инструмент помогает вам в изучении книг Шрилы Прабхупады, подготовке к лекциям или служении, вы можете поддержать автора добровольным пожертвованием на любую сумму через Tribute — принимаются российские карты, СБП и зарубежные карты.',
-    ctaTributeWeb: 'Поддержать через Tribute',
-    ctaTributeTg: 'Открыть в Telegram',
+    ctaTributeWeb: 'Поблагодарить на сайте',
+    ctaTributeTg: 'Поблагодарить в Telegram',
     footerTag: 'Библиотека книг Шрилы Прабхупады',
   },
   en: {
@@ -73,6 +74,7 @@ const I18N = {
     navSupport: 'Support',
     footerPrivacy: 'Privacy Policy',
     footerHome: 'Home',
+    footerDonate: 'Support the author',
     guideFullNote: 'Looking for a plain-language screen map, tips for beginners, and a guide to all 14 Studio tools?',
     guideFullBtn: 'Open Full User Guide',
     faqTitle: 'Frequently Asked Questions',
@@ -80,7 +82,7 @@ const I18N = {
       'Clear answers for both newcomers and senior devotees: siddhanta safeguards, verifiable citations, privacy, offline use, and access without VPN.',
     themeDark: 'Dark',
     themeLight: 'Light',
-    heroEyebrow: 'A non-commercial gift to the Vaishnava community',
+    heroEyebrow: 'Non-commercial project',
     heroTitle: 'Srila Prabhupada’s Library with an AI Study Assistant',
     heroLead:
       'Bhagavad-gita, Srimad-Bhagavatam, Caitanya-caritamrta, Nectar of Devotion, Nectar of Instruction, Sri Isopanisad, and Srila Prabhupada’s other books unified in one fast library. Ask philosophical questions in natural language and receive source-grounded answers with clickable verse citations.',
@@ -122,11 +124,11 @@ const I18N = {
       'Reading and searching the library require no key. To unlock the AI assistant, pick the provider that fits your region and paste your personal key in Settings.',
     supportTitle: 'Support the Project',
     supportP1:
-      'SHUKABASE AI is a completely non-commercial gift created out of gratitude to the Vaishnava community. There are no subscriptions, ads, or paywalls.',
+      'SHUKABASE AI is a completely non-commercial project created out of gratitude to the Vaishnava community. There are no subscriptions, ads, or paywalls.',
     supportP2:
       'If this library supports your study, teaching, or service, you can offer a voluntary open-amount donation via Tribute — supporting international and Russian cards.',
-    ctaTributeWeb: 'Support via Tribute',
-    ctaTributeTg: 'Open in Telegram',
+    ctaTributeWeb: 'Donate on the web',
+    ctaTributeTg: 'Donate in Telegram',
     footerTag: 'Srila Prabhupada’s Scripture Library',
   },
 };
