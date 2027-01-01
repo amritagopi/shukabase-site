@@ -12,12 +12,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <header class="header">
     <div class="container--wide header__inner">
       <a class="brand" href="index.html">
+        <img class="brand__mark" src="logo192.png" alt="" width="26" height="26" aria-hidden="true" />
         <span>SHUKABASE</span>
         <span class="brand__tag">AI</span>
       </a>
@@ -45,6 +46,7 @@
         <a class="mobile-nav__link" href="index.html#support" data-i18n="navSupport">Поддержать</a>
       </div>
     </nav>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   </header>
 
   <main class="doc-body">
@@ -165,6 +167,6 @@
     </div>
   </footer>
 
-  <script src="app.js" defer></script>
+  <script src="app.js?v=3" defer></script>
 </body>
 </html>

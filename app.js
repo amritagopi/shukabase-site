@@ -313,7 +313,7 @@ function applyLang() {
   renderFaq();
 }
 
-function renderStudio() {
+function renderStudio(animate = false) {
   const tabsEl = document.getElementById('studioTabs');
   const gridEl = document.getElementById('studioGrid');
   if (!tabsEl || !gridEl) return;
@@ -328,7 +328,7 @@ function renderStudio() {
     btn.textContent = lang === 'ru' ? cat.ru : cat.en;
     btn.addEventListener('click', () => {
       activeCat = cat.id;
-      renderStudio();
+      renderStudio(true);
     });
     tabsEl.appendChild(btn);
   });
@@ -336,8 +336,8 @@ function renderStudio() {
   const visible = activeCat === 'all' ? STUDIO_TOOLS : STUDIO_TOOLS.filter((t) => t.cat === activeCat);
   gridEl.innerHTML = visible
     .map(
-      (tool) => `
-      <article class="tool-card">
+      (tool, idx) => `
+      <article class="tool-card${animate ? ' tab-enter' : ''}" style="--stagger-delay: ${Math.min(idx * 35, 315)}ms">
         <img class="tool-card__img" src="assets/cards/${tool.id}.webp" alt="${lang === 'ru' ? tool.ru : tool.en}" width="72" height="72" loading="lazy" />
         <div>
           <h3 class="tool-card__title">${lang === 'ru' ? tool.ru : tool.en}</h3>
@@ -348,7 +348,7 @@ function renderStudio() {
     .join('');
 }
 
-function renderGuide() {
+function renderGuide(animate = false) {
   const tabsEl = document.getElementById('providerTabs');
   const panelEl = document.getElementById('guidePanel');
   if (!tabsEl || !panelEl) return;
@@ -363,10 +363,16 @@ function renderGuide() {
     btn.textContent = lang === 'ru' ? p.tabRu : p.tabEn;
     btn.addEventListener('click', () => {
       activeProvider = p.id;
-      renderGuide();
+      renderGuide(true);
     });
     tabsEl.appendChild(btn);
   });
+
+  if (animate) {
+    panelEl.classList.remove('tab-enter');
+    void panelEl.offsetWidth;
+    panelEl.classList.add('tab-enter');
+  }
 
   const cur = PROVIDERS.find((p) => p.id === activeProvider) || PROVIDERS[0];
   const steps = lang === 'ru' ? cur.stepsRu : cur.stepsEn;
@@ -469,7 +475,7 @@ function renderGuide() {
   });
 })();
 
-function renderFaq() {
+function renderFaq(animate = false) {
   const tabsEl = document.getElementById('faqTabs');
   const listEl = document.getElementById('faqList');
   if (!tabsEl || !listEl || typeof FAQ_CATEGORIES === 'undefined' || typeof FAQ_ITEMS === 'undefined') return;
@@ -484,7 +490,7 @@ function renderFaq() {
     btn.textContent = lang === 'ru' ? cat.ru : cat.en;
     btn.addEventListener('click', () => {
       activeFaqCat = cat.id;
-      renderFaq();
+      renderFaq(true);
     });
     tabsEl.appendChild(btn);
   });
@@ -493,7 +499,7 @@ function renderFaq() {
   listEl.innerHTML = visible
     .map(
       (item, idx) => `
-      <details class="faq-item"${idx === 0 ? ' open' : ''}>
+      <details class="faq-item${animate ? ' tab-enter' : ''}" style="--stagger-delay: ${Math.min(idx * 35, 245)}ms"${idx === 0 ? ' open' : ''}>
         <summary class="faq-item__q">${lang === 'ru' ? item.qRu : item.qEn}</summary>
         <div class="faq-item__a">${lang === 'ru' ? item.aRu : item.aEn}</div>
       </details>`
@@ -532,3 +538,137 @@ if (menuToggle && mobileNav) {
 }
 
 applyLang();
+
+// Noble motion choreography: scroll progress, progressive reveal, spotlight glow & subtle 3D tilt
+(function setupMotion() {
+  const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const finePointer = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  // 1. Feather-gradient reading progress bar
+  const progressBar = document.getElementById('scrollProgress');
+  if (progressBar) {
+    let ticking = false;
+    const updateProgress = () => {
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const ratio = Math.min(1, Math.max(0, window.scrollY / maxScroll));
+      progressBar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+      ticking = false;
+    };
+    const onScroll = () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(updateProgress);
+      }
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    updateProgress();
+  }
+
+  if (reducedMotion) return;
+
+  document.documentElement.classList.add('has-motion');
+
+  // 2. Progressive scroll reveal with strict visibility guarantee
+  const revealTargets = [
+    ...document.querySelectorAll('.section__header, .format-card, .principle, .guide-panel, .support__cover, .support__body, .studio-grid .tool-card'),
+  ];
+
+  if ('IntersectionObserver' in window && revealTargets.length) {
+    const groups = new Map();
+    revealTargets.forEach((el) => {
+      const parent = el.parentElement;
+      const idx = groups.get(parent) || 0;
+      groups.set(parent, idx + 1);
+      el.classList.add('reveal');
+      el.style.setProperty('--reveal-delay', `${Math.min(idx * 55, 275)}ms`);
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.96) {
+        el.classList.add('is-visible');
+      }
+    });
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { rootMargin: '0px 0px -5% 0px', threshold: 0.04 }
+    );
+
+    revealTargets.forEach((el) => {
+      if (!el.classList.contains('is-visible')) io.observe(el);
+    });
+
+    // Ensure anchor jumps or fast scrolls never leave anything above the fold hidden
+    const revealAboveViewport = () => {
+      revealTargets.forEach((el) => {
+        if (!el.classList.contains('is-visible') && el.getBoundingClientRect().top < window.innerHeight * 1.05) {
+          el.classList.add('is-visible');
+          io.unobserve(el);
+        }
+      });
+    };
+    window.addEventListener('hashchange', () => setTimeout(revealAboveViewport, 120));
+    window.addEventListener('scroll', revealAboveViewport, { passive: true });
+  }
+
+  if (!finePointer) return;
+
+  // 3. Delegated spotlight glow for cards
+  document.addEventListener('pointermove', (e) => {
+    const card = e.target && e.target.closest ? e.target.closest('.format-card, .tool-card') : null;
+    if (!card) return;
+    const rect = card.getBoundingClientRect();
+    card.style.setProperty('--mx', `${(e.clientX - rect.left).toFixed(1)}px`);
+    card.style.setProperty('--my', `${(e.clientY - rect.top).toFixed(1)}px`);
+  }, { passive: true });
+
+  // 4. Tactile 3D tilt + soft glass glare on hero and support artworks
+  document.querySelectorAll('.hero__artwork, .support__cover').forEach((card) => {
+    let targetRx = 0;
+    let targetRy = 0;
+    let currentRx = 0;
+    let currentRy = 0;
+    let rafId = 0;
+
+    const animate = () => {
+      currentRx += (targetRx - currentRx) * 0.14;
+      currentRy += (targetRy - currentRy) * 0.14;
+      card.style.setProperty('--rx', `${currentRx.toFixed(2)}deg`);
+      card.style.setProperty('--ry', `${currentRy.toFixed(2)}deg`);
+      if (Math.abs(targetRx - currentRx) > 0.02 || Math.abs(targetRy - currentRy) > 0.02) {
+        rafId = requestAnimationFrame(animate);
+      } else {
+        rafId = 0;
+      }
+    };
+
+    const kick = () => {
+      if (!rafId) rafId = requestAnimationFrame(animate);
+    };
+
+    card.addEventListener('pointermove', (e) => {
+      const rect = card.getBoundingClientRect();
+      const px = (e.clientX - rect.left) / rect.width;
+      const py = (e.clientY - rect.top) / rect.height;
+      targetRy = (px - 0.5) * 7.5;
+      targetRx = (0.5 - py) * 6.5;
+      card.style.setProperty('--gx', `${(px * 100).toFixed(1)}%`);
+      card.style.setProperty('--gy', `${(py * 100).toFixed(1)}%`);
+      card.style.setProperty('--glare', '1');
+      kick();
+    }, { passive: true });
+
+    card.addEventListener('pointerleave', () => {
+      targetRx = 0;
+      targetRy = 0;
+      card.style.setProperty('--glare', '0');
+      kick();
+    });
+  });
+})();
