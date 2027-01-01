@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHUKABASE AI — Библиотека книг Шрилы Прабхупады с ИИ-ассистентом</title>
+  <meta name="description" content="Бесплатная некоммерческая библиотека книг Шрилы Прабхупады с гибридным поиском и ИИ-ассистентом, строго следующим гаудия-вайшнавской сиддханте." />
+  <meta property="og:title" content="SHUKABASE AI — Библиотека книг Шрилы Прабхупады" />
+  <meta property="og:description" content="Веб-версия и офлайн-приложение для изучения Бхагавад-гиты, Шримад-Бхагаватам и Чайтанья-чаритамриты с кликабельными ссылками на стихи." />
+  <meta property="og:image" content="assets/hero-cover.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container--wide header__inner">
+      <a class="brand" href="#top">
+        SHUKABASE <span class="brand__tag">AI</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="#formats" data-i18n="navFormats">Форматы</a>
+        <a class="nav__link" href="#studio" data-i18n="navStudio">Студия</a>
+        <a class="nav__link" href="#guide" data-i18n="navGuide">Запуск за 3 шага</a>
+        <a class="nav__link" href="#support" data-i18n="navSupport">Поддержать</a>
+      </nav>
+      <div class="header__controls">
+        <button class="pill-btn" id="langToggle" type="button" aria-label="Switch language">EN</button>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Переключить тему" data-i18n="themeDark">Тёмная</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container--wide hero__grid">
+        <div>
+          <p class="hero__eyebrow" data-i18n="heroEyebrow">Некоммерческий подарок вайшнавскому сообществу</p>
+          <h1 class="hero__title" data-i18n="heroTitle">Библиотека книг Шрилы Прабхупады с ИИ-ассистентом</h1>
+          <p class="hero__lead" data-i18n="heroLead">
+            Бхагавад-гита, Шримад-Бхагаватам, Чайтанья-чаритамрита, Нектар наставлений, Шри Ишопанишад и учебные курсы ИСККОН в единой базе. Задавайте сложные философские вопросы обычным языком и получайте точные ответы со строгой верностью сиддханте и кликабельными ссылками прямо на стихи и комментарии.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" id="webAppLink" href="https://amritagopi.github.io/shukabase-ai/" target="_blank" rel="noopener noreferrer" data-i18n="ctaWeb">Открыть веб-версию</a>
+            <a class="btn btn--secondary" href="https://github.com/amritagopi/shukabase-gemini/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="ctaDesktop">Скачать для Windows</a>
+          </div>
+          <p class="hero__note" data-i18n="heroNote">
+            Без регистрации, без подписок и без передачи ваших диалогов на чужие серверы. Чтение книг и гибридный поиск работают сразу и бесплатно.
+          </p>
+        </div>
+        <div class="hero__artwork">
+          <img src="assets/hero-cover.webp" alt="Книги священных писаний, павлинье перо и латунная лампада в утреннем свете Вриндавана" width="1344" height="756" fetchpriority="high" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="formats">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" data-i18n="formatsTitle">Два формата на одной базе знаний</h2>
+          <p class="section__desc" data-i18n="formatsDesc">
+            Выбирайте то, что удобнее сегодня: быстрая веб-версия с телефона или полностью автономная библиотека на компьютере.
+          </p>
+        </div>
+
+        <div class="formats">
+          <article class="format-card">
+            <span class="format-card__label" data-i18n="webLabel">В браузере · Телефон и ПК</span>
+            <h3 class="format-card__title" data-i18n="webTitle">Веб-версия (PWA)</h3>
+            <ul class="format-card__list">
+              <li data-i18n="webPoint1">Открывается за секунду без установки, можно добавить на главный экран телефона.</li>
+              <li data-i18n="webPoint2">Чтение всех 40 434 разделов и умный поиск по смыслу, санскриту и точным стихам (БГ 2.13, ШБ 1.8.25) доступны сразу бесплатно.</li>
+              <li data-i18n="webPoint3">История ваших чатов и личный API-ключ хранятся только локально в вашем браузере.</li>
+              <li data-i18n="webPoint4">Поисковый сервер работает в России без VPN и без ограничений Cloudflare.</li>
+            </ul>
+            <div class="format-card__footer">
+              <a class="btn btn--primary" href="https://amritagopi.github.io/shukabase-ai/" target="_blank" rel="noopener noreferrer" data-i18n="ctaWeb">Открыть веб-версию</a>
+            </div>
+          </article>
+
+          <article class="format-card">
+            <span class="format-card__label" data-i18n="deskLabel">Автономно · Windows</span>
+            <h3 class="format-card__title" data-i18n="deskTitle">Настольное приложение</h3>
+            <ul class="format-card__list">
+              <li data-i18n="deskPoint1">Полная библиотека и векторный поиск работают на вашем компьютере даже без интернета.</li>
+              <li data-i18n="deskPoint2">Лёгкий поисковый движок на ONNX без тяжёлого PyTorch — ответ поиска за доли секунды на обычном процессоре.</li>
+              <li data-i18n="deskPoint3">Удобная книжная читалка со светлой («тёплая бумага») и мягкой тёмной темой.</li>
+              <li data-i18n="deskPoint4">Идеально для глубокой подготовки к лекциям, курсам Бхакти-шастри и Бхакти-вайбхава.</li>
+            </ul>
+            <div class="format-card__footer">
+              <a class="btn btn--secondary" href="https://github.com/amritagopi/shukabase-gemini/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="ctaDesktop">Скачать для Windows</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="principles">
+          <div class="principle">
+            <h3 data-i18n="p1Title">Строгая верность сиддханте</h3>
+            <p data-i18n="p1Text">Стих, пословный перевод и комментарий Шрилы Прабхупады связаны вместе. В белый список допущены только модели, прошедшие экзамен по сиддханте с 98–100% валидных цитат.</p>
+          </div>
+          <div class="principle">
+            <h3 data-i18n="p2Title">Гибридный поиск + GraphRAG</h3>
+            <p data-i18n="p2Text">Одновременный поиск по точным номерам стихов, санскритским терминам (SQLite FTS5), смысловым векторам BGE-M3 (RU + EN) и графу связей между книгами.</p>
+          </div>
+          <div class="principle">
+            <h3 data-i18n="p3Title">Кликабельные первоисточники</h3>
+            <p data-i18n="p3Text">Каждое утверждение ИИ сопровождается ссылкой на конкретный стих — один клик открывает нужный том прямо рядом с чатом.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="studio">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" data-i18n="studioTitle">14 инструментов Студии</h2>
+          <p class="section__desc" data-i18n="studioDesc">
+            Специализированные режимы для изучения шастр, подготовки лекций, творчества и ежедневной садханы — каждый опирается на библиотеку и проверяемые цитаты.
+          </p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Категории инструментов Студии" id="studioTabs"></div>
+        <div class="studio-grid" id="studioGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="guide">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" data-i18n="guideTitle">Подключение ИИ за 3 шага</h2>
+          <p class="section__desc" data-i18n="guideDesc">
+            Читать книги и искать по всей библиотеке можно сразу без ключей. Чтобы включить диалог с ИИ-ассистентом, выберите удобный провайдер — всё работает напрямую с вашего устройства по вашему личному ключу.
+          </p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Выбор провайдера ИИ" id="providerTabs"></div>
+        <div class="guide-panel" id="guidePanel"></div>
+      </div>
+    </section>
+
+    <section class="section" id="support">
+      <div class="container">
+        <div class="support__grid">
+          <div class="support__cover">
+            <img src="assets/tribute-cover.webp" alt="Раскрытая книга священных писаний с Маха-мантрой на деванагари в тёплом свете лампады" width="1344" height="756" loading="lazy" />
+          </div>
+          <div class="support__body">
+            <h2 class="section__title" data-i18n="supportTitle">Поддержать проект</h2>
+            <p data-i18n="supportP1">
+              SHUKABASE AI — полностью некоммерческий проект, созданный из благодарности вайшнавскому сообществу. В приложении нет платных подписок, рекламы и скрытых ограничений.
+            </p>
+            <p data-i18n="supportP2">
+              Если инструмент помогает вам в изучении книг Шрилы Прабхупады, подготовке к лекциям или служении, вы можете поддержать автора добровольным пожертвованием на любую свободную сумму через Tribute — принимаются российские карты, СБП и зарубежные карты.
+            </p>
+            <div class="support__actions">
+              <a class="btn btn--primary" href="https://web.tribute.tg/d/XWN" target="_blank" rel="noopener noreferrer" data-i18n="ctaTributeWeb">Поддержать через Tribute</a>
+              <a class="btn btn--secondary" href="https://t.me/tribute/app?startapp=dXWN" target="_blank" rel="noopener noreferrer" data-i18n="ctaTributeTg">Открыть в Telegram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container--wide footer__inner">
+      <div>
+        <strong>SHUKABASE AI</strong> · <span data-i18n="footerTag">Библиотека книг Шрилы Прабхупады</span>
+      </div>
+      <div class="footer__links">
+        <a href="mailto:anna.chemeris.bvg@gmail.com">anna.chemeris.bvg@gmail.com</a>
+        <a href="https://web.tribute.tg/d/XWN" target="_blank" rel="noopener noreferrer">Tribute</a>
+        <a href="https://github.com/amritagopi" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
