@@ -7,6 +7,7 @@ const I18N = {
     navFaq: 'FAQ',
     navSupport: 'Поддержать',
     footerPrivacy: 'Конфиденциальность',
+    footerHome: 'Главная',
     guideFullNote: 'Нужна подробная карта экрана, советы новичкам и разбор всех 14 инструментов простыми словами?',
     guideFullBtn: 'Открыть полное руководство',
     faqTitle: 'Частые вопросы (FAQ)',
@@ -17,11 +18,11 @@ const I18N = {
     heroEyebrow: 'Некоммерческий подарок вайшнавскому сообществу',
     heroTitle: 'Библиотека книг Шрилы Прабхупады с ИИ-ассистентом',
     heroLead:
-      'Бхагавад-гита, Шримад-Бхагаватам, Чайтанья-чаритамрита, Нектар наставлений, Шри Ишопанишад и учебные курсы ИСККОН в единой базе. Задавайте сложные философские вопросы обычным языком и получайте точные ответы со строгой верностью сиддханте и кликабельными ссылками прямо на стихи и комментарии.',
+      'Бхагавад-гита, Шримад-Бхагаватам, Чайтанья-чаритамрита, Нектар наставлений, Шри Ишопанишад и учебные курсы ИСККОН в единой базе. Задавайте философские вопросы обычным языком и получайте ответы с опорой на первоисточники и кликабельными ссылками прямо на стихи и комментарии.',
     ctaWeb: 'Открыть веб-версию',
     ctaDesktop: 'Скачать для Windows',
     heroNote:
-      'Без регистрации, без подписок и без передачи ваших диалогов на чужие серверы. Чтение книг и гибридный поиск работают сразу и бесплатно.',
+      'Без регистрации и подписок. История чатов и ключ хранятся только на вашем устройстве; текст запроса передаётся поисковому серверу библиотеки и выбранному вами ИИ-провайдеру.',
     formatsTitle: 'Два формата на одной базе знаний',
     formatsDesc:
       'Выбирайте то, что удобнее сегодня: быстрая веб-версия с телефона или полностью автономная библиотека на компьютере.',
@@ -29,25 +30,25 @@ const I18N = {
     webTitle: 'Веб-версия (PWA)',
     webPoint1: 'Открывается за секунду без установки, можно добавить на главный экран телефона.',
     webPoint2:
-      'Чтение всех 40 434 разделов и умный поиск по смыслу, санскриту и точным стихам (БГ 2.13, ШБ 1.8.25) доступны сразу бесплатно.',
+      'Чтение более 40 000 разделов и умный поиск по смыслу, санскриту и точным стихам (БГ 2.13, ШБ 1.8.25) доступны сразу бесплатно.',
     webPoint3: 'История ваших чатов и личный API-ключ хранятся только локально в вашем браузере.',
-    webPoint4: 'Поисковый сервер работает в России без VPN и без ограничений Cloudflare.',
+    webPoint4: 'Поисковый сервер размещён в Yandex Cloud; по нашим проверкам сайт и веб-версия открываются в России без VPN.',
     deskLabel: 'Автономно · Windows',
     deskTitle: 'Настольное приложение',
     deskPoint1: 'Полная библиотека и векторный поиск работают на вашем компьютере даже без интернета.',
     deskPoint2:
       'Лёгкий поисковый движок на ONNX без тяжёлого PyTorch — ответ поиска за доли секунды на обычном процессоре.',
     deskPoint3: 'Удобная книжная читалка со светлой («тёплая бумага») и мягкой тёмной темой.',
-    deskPoint4: 'Идеально для глубокой подготовки к лекциям, курсам Бхакти-шастри и Бхакти-вайбхава.',
-    p1Title: 'Строгая верность сиддханте',
+    deskPoint4: 'Подходит для глубокой подготовки к лекциям, курсам Бхакти-шастри и Бхакти-вайбхава.',
+    p1Title: 'Опора на сиддханту',
     p1Text:
-      'Стих, пословный перевод и комментарий Шрилы Прабхупады связаны вместе. В белый список допущены только модели, прошедшие экзамен по сиддханте с 98–100% валидных цитат.',
+      'Стих, пословный перевод и комментарий Шрилы Прабхупады связаны вместе. Мы вручную проверяем ответы рекомендуемых моделей на сложных вопросах по сиддханте и исключаем модели, которые искажают цитаты.',
     p2Title: 'Гибридный поиск + GraphRAG',
     p2Text:
       'Одновременный поиск по точным номерам стихов, санскритским терминам (SQLite FTS5), смысловым векторам BGE-M3 (RU + EN) и графу связей между книгами.',
     p3Title: 'Кликабельные первоисточники',
     p3Text:
-      'Каждое утверждение ИИ сопровождается ссылкой на конкретный стих — один клик открывает нужный том прямо рядом с чатом.',
+      'ИИ-помощнику предписано подкреплять ключевые утверждения ссылками на стихи — один клик открывает нужный том прямо рядом с чатом, чтобы вы могли сверить текст сами.',
     studioTitle: '14 инструментов Студии',
     studioDesc:
       'Специализированные режимы для изучения шастр, подготовки лекций, творчества и ежедневной садханы — каждый опирается на библиотеку и проверяемые цитаты.',
@@ -58,7 +59,7 @@ const I18N = {
     supportP1:
       'SHUKABASE AI — полностью некоммерческий проект, созданный из благодарности вайшнавскому сообществу. В приложении нет платных подписок, рекламы и скрытых ограничений.',
     supportP2:
-      'Если инструмент помогает вам в изучении книг Шрилы Прабхупады, подготовке к лекциям или служении, вы можете поддержать автора добровольным пожертвованием на любую свободную сумму через Tribute — принимаются российские карты, СБП и зарубежные карты.',
+      'Если инструмент помогает вам в изучении книг Шрилы Прабхупады, подготовке к лекциям или служении, вы можете поддержать автора добровольным пожертвованием на любую сумму через Tribute — принимаются российские карты, СБП и зарубежные карты.',
     ctaTributeWeb: 'Поддержать через Tribute',
     ctaTributeTg: 'Открыть в Telegram',
     footerTag: 'Библиотека книг Шрилы Прабхупады',
@@ -71,6 +72,7 @@ const I18N = {
     navFaq: 'FAQ',
     navSupport: 'Support',
     footerPrivacy: 'Privacy Policy',
+    footerHome: 'Home',
     guideFullNote: 'Looking for a plain-language screen map, tips for beginners, and a guide to all 14 Studio tools?',
     guideFullBtn: 'Open Full User Guide',
     faqTitle: 'Frequently Asked Questions',
@@ -79,39 +81,39 @@ const I18N = {
     themeDark: 'Dark',
     themeLight: 'Light',
     heroEyebrow: 'A non-commercial gift to the Vaishnava community',
-    heroTitle: 'Srila Prabhupada’s Library with a Siddhanta-Faithful AI Assistant',
+    heroTitle: 'Srila Prabhupada’s Library with an AI Study Assistant',
     heroLead:
-      'Bhagavad-gita, Srimad-Bhagavatam, Caitanya-caritamrta, Nectar of Instruction, Sri Isopanisad, and ISKCON study guides unified in one fast library. Ask deep philosophical questions in natural language and receive accurate answers grounded in Gaudiya Vaishnava siddhanta with clickable verse citations.',
+      'Bhagavad-gita, Srimad-Bhagavatam, Caitanya-caritamrta, Nectar of Instruction, Sri Isopanisad, and ISKCON study guides unified in one fast library. Ask philosophical questions in natural language and receive source-grounded answers with clickable verse citations.',
     ctaWeb: 'Open Web App',
     ctaDesktop: 'Download for Windows',
     heroNote:
-      'No registration, no subscriptions, and your chats stay private on your device. Reading and hybrid search work immediately for free.',
+      'No registration or subscriptions. Your chats and API key stay on your device; queries are sent to our library search server and the AI provider you choose.',
     formatsTitle: 'Two Formats, One Unified Library',
     formatsDesc:
       'Use whichever fits your day: an instant web app on phone and desktop, or a fully offline Windows application.',
     webLabel: 'Browser · Phone & Desktop',
     webTitle: 'Web App (PWA)',
-    webPoint1: 'Opens instantly with zero installation and can be pinned to your phone home screen.',
+    webPoint1: 'Opens immediately with no installation and can be added to your phone home screen.',
     webPoint2:
-      'Read all 40,434 sections and search by meaning, Sanskrit terms, or exact verses (BG 2.13, SB 1.8.25) completely free.',
+      'Read over 40,000 sections and search by meaning, Sanskrit terms, or exact verses (BG 2.13, SB 1.8.25) completely free.',
     webPoint3: 'Your conversation history and personal API key remain stored strictly in your own browser.',
-    webPoint4: 'Fast search server accessible directly without Cloudflare throttling.',
+    webPoint4: 'Search server hosted in Yandex Cloud for fast access without VPN.',
     deskLabel: 'Offline · Windows',
     deskTitle: 'Desktop Application',
     deskPoint1: 'Full scripture library and semantic vector search run locally even without internet.',
     deskPoint2:
       'Lightweight ONNX Runtime search engine without heavy PyTorch — sub-second queries on an ordinary CPU.',
-    deskPoint3: 'Calm bookish reader with Warm Paper light mode and gentle dark mode.',
+    deskPoint3: 'A quiet, book-like reader with Warm Paper light mode and gentle dark mode.',
     deskPoint4: 'Built for deep study, lecture preparation, Bhakti-shastri, and Bhakti-vaibhava courses.',
-    p1Title: 'Strict Fidelity to Siddhanta',
+    p1Title: 'Grounded in Siddhanta',
     p1Text:
-      'Sanskrit verse, word-for-word synonyms, translation, and Srila Prabhupada’s purport stay linked together. Only models verified at 98–100% valid citations enter the whitelist.',
+      'Sanskrit verse, word-for-word synonyms, translation, and Srila Prabhupada’s purport stay linked together. We manually review recommended models on difficult siddhanta questions and remove models that distort citations.',
     p2Title: 'Hybrid Search + GraphRAG',
     p2Text:
       'Combines exact verse lookup, SQLite FTS5 term search, multilingual BGE-M3 vectors (RU + EN + Sanskrit), and cross-book knowledge graph reports.',
     p3Title: 'Clickable Primary Sources',
     p3Text:
-      'Every claim carries a clickable verse badge that opens the exact book section right beside your conversation.',
+      'The assistant is instructed to back key claims with clickable verse badges that open the book section right beside your conversation so you can verify every quote yourself.',
     studioTitle: '14 Studio Tools',
     studioDesc:
       'Purpose-built workflows for scripture study, preaching, creative writing, and daily sadhana — each grounded in verifiable citations.',
@@ -141,7 +143,7 @@ const STUDIO_TOOLS = [
   { id: 'analogy_finder', cat: 'academy', ru: 'Детектив аналогий', en: 'Analogy Detective', ruD: 'Подбирает книжные аналогии и примеры по теме.', enD: 'Finds book-grounded analogies for any topic.' },
   { id: 'siddhanta_check', cat: 'academy', ru: 'Сиддханта чек', en: 'Siddhanta Check', ruD: 'Проверяет утверждение строго по канону Шрилы Прабхупады.', enD: 'Verifies a statement strictly against primary canon.' },
   { id: 'word_scope', cat: 'academy', ru: 'Лингвистический микроскоп', en: 'Linguistic Microscope', ruD: 'Сравнивает пословные переводы санскритского термина по всей базе.', enD: 'Compares word-for-word synonyms across the entire library.' },
-  { id: 'timeline_builder', cat: 'academy', ru: 'Хронолог лил', en: 'Leela Chronologer', ruD: 'Выстраивает хронологию событий с точными ссылками.', enD: 'Builds a cited chronology of scriptural episodes.' },
+  { id: 'timeline_builder', cat: 'academy', ru: 'Хронолог лил', en: 'Lila Chronologer', ruD: 'Выстраивает хронологию событий с точными ссылками.', enD: 'Builds a cited chronology of scriptural episodes.' },
   { id: 'lecture_architect', cat: 'preaching', ru: 'Архитектор выступления', en: 'Talk Architect', ruD: 'Собирает структуру лекции с опорой на стихи и комментарии.', enD: 'Prepares a scripture-grounded talk outline.' },
   { id: 'scientific_pitch', cat: 'preaching', ru: 'Наука и шастра', en: 'Science & Shastra', ruD: 'Помогает аккуратно выстроить междисциплинарный диалог.', enD: 'Structures careful interdisciplinary explanations.' },
   { id: 'debate_trainer', cat: 'preaching', ru: 'Тренер дебатов', en: 'Debate Trainer', ruD: 'Практика уважительной дискуссии с опорой на шастры.', enD: 'Practice respectful, source-backed dialogue.' },
@@ -159,72 +161,88 @@ const PROVIDERS = [
     id: 'ru_proxy',
     tabRu: 'Россия без VPN (ProxyAPI)',
     tabEn: 'Russia without VPN (ProxyAPI)',
-    metaRu: 'Работает напрямую из РФ без VPN · Оплата картой РФ или по СБП · Пополнение от 200 ₽, без подписки',
-    metaEn: 'Works directly from Russia without VPN · Local RUB cards & SBP · Pay-as-you-go',
+    metaRu: 'Работает напрямую из России без VPN · Оплата картой РФ или по СБП · Пополнение от 200 ₽, без подписки',
+    metaEn: 'Works directly from Russia without VPN · Local RUB cards & SBP · Pay-as-you-go (from 200 ₽)',
     stepsRu: [
-      { t: 'Откройте ProxyAPI', d: 'Зарегистрируйтесь на <a href="https://proxyapi.ru" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> и пополните баланс (минимальная сумма пополнения — 200 ₽). По нашему замеру один вопрос стоит от ~1 ₽ на Gemini 3.5 Flash-Lite до ~10 ₽ на Gemini 3.8 Flash, то есть 200 ₽ — это примерно 20 вопросов к Gemini 3.8 Flash или около 180 к Gemini 3.5 Flash-Lite.' },
+      { t: 'Откройте ProxyAPI', d: 'Зарегистрируйтесь на <a href="https://proxyapi.ru" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> и пополните баланс (минимальная сумма пополнения — 200 ₽). По нашему замеру один вопрос стоит около 10 ₽ на Gemini 3.8 Flash (~20 вопросов на 200 ₽) или около 0,17 ₽ на Gemma 4 31B (более 1 000 вопросов на 200 ₽).' },
       { t: 'Создайте API-ключ', d: 'В личном кабинете откройте раздел «API ключи», нажмите «Создать ключ» и скопируйте его.' },
-      { t: 'Вставьте ключ в SHUKABASE', d: 'Откройте Настройки → вкладка «ProxyAPI», вставьте ключ и выберите <strong>gemini-3.8-flash</strong> (глубокий разбор) или <strong>gemini-3.5-flash-lite</strong> (быстрые ответы).' },
+      { t: 'Вставьте ключ в SHUKABASE', d: 'Откройте Настройки → вкладка «ProxyAPI (RU)», вставьте ключ и выберите <strong>Gemini 3.8 Flash</strong> (глубокий разбор) или <strong>Gemma 4 31B</strong> (экономичный вариант).' },
     ],
     stepsEn: [
-      { t: 'Open ProxyAPI', d: 'Create an account at <a href="https://proxyapi.ru" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> and top up your balance (the minimum top-up is 200 ₽). In our measurements one question costs from about 1 ₽ on Gemini 3.5 Flash-Lite to about 10 ₽ on Gemini 3.8 Flash.' },
+      { t: 'Open ProxyAPI', d: 'Create an account at <a href="https://proxyapi.ru" target="_blank" rel="noopener noreferrer">proxyapi.ru</a> and top up your balance (minimum top-up is 200 ₽). In our measurements one question costs about 10 ₽ on Gemini 3.8 Flash or about 0.17 ₽ on Gemma 4 31B.' },
       { t: 'Generate an API Key', d: 'In your dashboard open API Keys, create a key, and copy it.' },
-      { t: 'Paste into SHUKABASE', d: 'Open Settings → ProxyAPI tab, paste the key, and choose <strong>gemini-3.8-flash</strong> or <strong>gemini-3.5-flash-lite</strong>.' },
+      { t: 'Paste into SHUKABASE', d: 'Open Settings → ProxyAPI tab, paste the key, and choose <strong>Gemini 3.8 Flash</strong> (deep study) or <strong>Gemma 4 31B</strong> (budget option).' },
     ],
-    tipRu: 'Рекомендуемый вариант для пользователей из России, которым нужна стабильная скорость без VPN и без зарубежных карт.',
-    tipEn: 'Recommended for users in Russia who want fast, reliable Gemini access without VPN.',
+    tipRu: 'Удобный вариант для пользователей из России, которым нужен доступ без VPN и без зарубежных карт.',
+    tipEn: 'Convenient for users in Russia who want direct access without VPN or foreign cards.',
   },
   {
     id: 'google_free',
     tabRu: 'Бесплатно (Google AI Studio)',
     tabEn: 'Free Tier (Google AI Studio)',
-    metaRu: '0 $/мес · Проверенные модели Gemini 3.8 Flash и Gemma 4 31B (до ~14 400 запросов/день) · Вне РФ или с VPN',
-    metaEn: '$0/month · Siddhanta-verified Gemini 3.8 Flash & Gemma 4 31B (up to ~14,400/day) · Global access',
+    metaRu: 'Бесплатно · Gemini 3.8 Flash и Gemma 4 31B · Вне России или с VPN',
+    metaEn: 'Free · Gemini 3.8 Flash & Gemma 4 31B · Outside Russia, or with a VPN',
     stepsRu: [
       { t: 'Войдите в Google AI Studio', d: 'Откройте <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/apikey</a> под обычным аккаунтом Google.' },
-      { t: 'Выпустите бесплатный ключ', d: 'Нажмите «Create API key» — банковская карта не нужна, бесплатного дневного лимита хватает для ежедневного изучения книг.' },
-      { t: 'Выберите модель в SHUKABASE', d: 'В Настройках выберите вкладку «Google AI Studio (Free)», вставьте ключ и выберите <strong>Gemini 3.8 Flash</strong> (~20/день) или проверенную <strong>Gemma 4 31B</strong> (до ~14 400/день).' },
+      { t: 'Выпустите бесплатный ключ', d: 'Нажмите «Create API key» — банковская карта не нужна, бесплатного дневного лимита обычно хватает для ежедневного изучения книг (лимиты задаются Google и могут меняться).' },
+      { t: 'Выберите модель в SHUKABASE', d: 'В Настройках выберите вкладку «Google AI Studio (Free)», вставьте ключ и выберите <strong>Gemini 3.8 Flash</strong> (наиболее точная в наших проверках) или <strong>Gemma 4 31B</strong> (более высокий бесплатный лимит).' },
     ],
     stepsEn: [
       { t: 'Open Google AI Studio', d: 'Visit <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/apikey</a> with any Google account.' },
-      { t: 'Create a Free Key', d: 'Click “Create API key” — no credit card needed, generous daily free allowance for daily study.' },
-      { t: 'Paste into SHUKABASE', d: 'Open Settings → Google AI Studio (Free), paste your key, and pick <strong>Gemini 3.8 Flash</strong> (~20/day) or siddhanta-verified <strong>Gemma 4 31B</strong> (up to ~14,400/day).' },
+      { t: 'Create a Free Key', d: 'Click “Create API key” — no credit card needed, with a free daily allowance managed by Google (quotas are not guaranteed and may change).' },
+      { t: 'Paste into SHUKABASE', d: 'Open Settings → Google AI Studio (Free), paste your key, and pick <strong>Gemini 3.8 Flash</strong> (most accurate in our checks) or <strong>Gemma 4 31B</strong> (higher free allowance).' },
     ],
-    tipRu: 'Если у Gemini 3.8 Flash закончится бесплатный дневной лимит, приложение автоматически переключится на резервную бесплатную модель (Gemini 3.5 Flash-Lite или Gemma 4 31B).',
-    tipEn: 'If Gemini 3.8 Flash reaches its free daily cap, SHUKABASE AI automatically falls back to Gemini 3.5 Flash-Lite or Gemma 4 31B.',
+    tipRu: 'Если у Gemini 3.8 Flash закончится бесплатный дневной лимит, приложение переключится на резервную бесплатную модель Gemma 4 31B и сообщит, какая модель ответила.',
+    tipEn: 'If Gemini 3.8 Flash reaches its free daily cap, SHUKABASE AI falls back to Gemma 4 31B and tells you which model answered.',
   },
   {
     id: 'openrouter_free',
     tabRu: 'Бесплатно (OpenRouter Free)',
     tabEn: 'Free Tier (OpenRouter Free)',
-    metaRu: '0 $/мес · Проверенная модель z-ai/glm-5.3:free (98.7% валидных цитат, уровень Бхакти-веданты)',
-    metaEn: '$0/month · Verified z-ai/glm-5.3:free (98.7% valid citations, deep scriptural synthesis)',
+    metaRu: 'Бесплатно · GLM 5.3 и Gemma 4 31B (бесплатные серверы, бывают лимиты по очереди)',
+    metaEn: 'Free · GLM 5.3 & Gemma 4 31B (community free endpoints, rate limits apply)',
     stepsRu: [
       { t: 'Создайте аккаунт OpenRouter', d: 'Зайдите на <a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">openrouter.ai/keys</a> (карта не требуется).' },
       { t: 'Создайте API-ключ', d: 'Нажмите «Create Key» и скопируйте строку, начинающуюся с <code>sk-or-...</code>.' },
-      { t: 'Включите OpenRouter Free', d: 'В Настройках SHUKABASE откройте вкладку «OpenRouter Free», вставьте ключ и выберите <strong>z-ai/glm-5.3:free</strong>.' },
+      { t: 'Включите OpenRouter Free', d: 'В Настройках SHUKABASE откройте вкладку «OpenRouter Free», вставьте ключ и выберите <strong>GLM 5.3</strong> или <strong>Gemma 4 31B</strong>.' },
     ],
     stepsEn: [
       { t: 'Sign in to OpenRouter', d: 'Visit <a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">openrouter.ai/keys</a> — no card required.' },
       { t: 'Create an API Key', d: 'Click “Create Key” and copy the <code>sk-or-...</code> key.' },
-      { t: 'Enable OpenRouter Free', d: 'In SHUKABASE Settings → OpenRouter Free, paste your key and select <strong>z-ai/glm-5.3:free</strong>.' },
+      { t: 'Enable OpenRouter Free', d: 'In SHUKABASE Settings → OpenRouter Free, paste your key and select <strong>GLM 5.3</strong> or <strong>Gemma 4 31B</strong>.' },
     ],
-    tipRu: 'Модель z-ai/glm-5.3:free на нашем тесте самостоятельно добирала дополнительные стихи из ШБ и ЧЧ и показала глубокий разбор уровня Бхакти-веданты.',
-    tipEn: 'z-ai/glm-5.3:free autonomously retrieves follow-up verses from SB and CC and passed our full siddhanta benchmark.',
+    tipRu: 'В автоматической проверке ссылок модель GLM 5.3 сама запрашивала дополнительные стихи из «Шримад-Бхагаватам» и «Чайтанья-чаритамриты». Пожалуйста, сверяйте ответы с первоисточниками одним кликом.',
+    tipEn: 'In our automated citation checks, GLM 5.3 autonomously fetched follow-up verses from Srimad-Bhagavatam and Caitanya-caritamrta. Always verify answers against the linked verses.',
   },
 ];
 
-let lang = localStorage.getItem('shukabase_site_lang') || 'ru';
+function safeGet(key) {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function safeSet(key, val) {
+  try {
+    localStorage.setItem(key, val);
+  } catch {
+    // storage disabled in private / in-app browser
+  }
+}
+
+let lang = safeGet('shukabase_site_lang') || 'ru';
 let activeCat = 'all';
 let activeFaqCat = 'all';
 let activeProvider = 'ru_proxy';
 let theme =
-  localStorage.getItem('shukabase_site_theme') ||
-  (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  safeGet('shukabase_site_theme') ||
+  (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 
 function applyTheme() {
   document.documentElement.setAttribute('data-theme', theme);
-  localStorage.setItem('shukabase_site_theme', theme);
+  safeSet('shukabase_site_theme', theme);
   const btn = document.getElementById('themeToggle');
   if (btn) {
     btn.textContent = theme === 'dark' ? I18N[lang].themeLight : I18N[lang].themeDark;
@@ -233,7 +251,18 @@ function applyTheme() {
 
 function applyLang() {
   document.documentElement.lang = lang;
-  localStorage.setItem('shukabase_site_lang', lang);
+  safeSet('shukabase_site_lang', lang);
+  const page = location.pathname.split('/').pop() || 'index.html';
+  if (page === 'guide.html') {
+    document.title = lang === 'ru' ? 'Руководство пользователя — SHUKABASE AI' : 'User Guide — SHUKABASE AI';
+  } else if (page === 'privacy.html') {
+    document.title = lang === 'ru' ? 'Политика конфиденциальности — SHUKABASE AI' : 'Privacy Policy — SHUKABASE AI';
+  } else {
+    document.title =
+      lang === 'ru'
+        ? 'SHUKABASE AI — Библиотека книг Шрилы Прабхупады с ИИ-ассистентом'
+        : 'SHUKABASE AI — Srila Prabhupada’s Library with an AI Study Assistant';
+  }
   document.querySelectorAll('[data-i18n]').forEach((el) => {
     const key = el.getAttribute('data-i18n');
     if (key && I18N[lang][key]) {

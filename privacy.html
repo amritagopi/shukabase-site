@@ -59,7 +59,7 @@
       <section class="doc-section">
         <h2>1. Какие данные хранятся на вашем устройстве</h2>
         <ul>
-          <li><strong>История диалогов и настройки оформления</strong> (язык, тема, размер шрифта) сохраняются локально: в папке данных приложения на компьютере (настольная версия) или в <code>localStorage</code> вашего браузера (веб-версия).</li>
+          <li><strong>История диалогов и настройки оформления</strong> (язык, тема) сохраняются локально: в папке данных приложения на компьютере (настольная версия) или в <code>localStorage</code> вашего браузера (веб-версия).</li>
           <li><strong>Личный API-ключ ИИ-провайдера</strong> (если вы решили подключить ИИ-чат) хранится только на вашем устройстве и никогда не отправляется автору приложения.</li>
         </ul>
       </section>
@@ -68,15 +68,15 @@
         <h2>2. Какие сетевые запросы совершает приложение</h2>
         <ul>
           <li><strong>Настольная версия (чтение и Быстрый поиск):</strong> работает полностью офлайн на вашем компьютере и не отправляет поисковые запросы в интернет.</li>
-          <li><strong>Веб-версия (поиск по библиотеке):</strong> поисковые запросы по книгам отправляются на наш публичный поисковый контейнер в Yandex Cloud только для выдачи отрывков из библиотеки; тексты переписок на этот сервер не отправляются и на нём не сохраняются (маршруты истории чатов на сервере отключены).</li>
+          <li><strong>Веб-версия (поиск по библиотеке):</strong> поисковые запросы, включая текст вашего вопроса к ИИ-помощнику, и номера открываемых разделов отправляются на наш поисковый сервер в Yandex Cloud только для выдачи отрывков из библиотеки. Наше приложение не сохраняет историю чатов и журналы запросов на сервере (маршруты истории отключены); технические журналы облачной платформы (IP-адрес, время обращения) обрабатываются Yandex Cloud.</li>
           <li><strong>ИИ-чат (по вашему выбору):</strong> когда вы отправляете сообщение ИИ-помощнику, текст запроса и найденные фрагменты книг передаются напрямую выбранному вами провайдеру (Google AI Studio, ProxyAPI или OpenRouter) в соответствии с его политикой конфиденциальности.</li>
-          <li><strong>Проверка обновлений:</strong> в настольной версии вне Microsoft Store приложение может обращаться к GitHub Releases для проверки наличия новой версии.</li>
+          <li><strong>Обновления настольной версии:</strong> при установке из Microsoft Store обновления доставляются средствами самого Microsoft Store.</li>
         </ul>
       </section>
 
       <section class="doc-section">
         <h2>3. Телеметрия и диагностика</h2>
-        <p>В приложении предусмотрен явный переключатель телеметрии в разделе «Настройки → О приложении». Мы не собираем имена, адреса электронной почты, API-ключи, тексты ваших вопросов или историю чтения. Если анонимные события запуска/выхода включены, их можно в любой момент отключить в один клик.</p>
+        <p>Мы не собираем имена, адреса электронной почты, API-ключи, тексты ваших вопросов или историю чтения. В веб-версии телеметрия не ведётся. В настольной версии возможна только минимальная анонимная статистика запусков и закрытий приложения (Aptabase), которую можно включить или отключить в разделе «Настройки → О приложении».</p>
       </section>
 
       <section class="doc-section">
@@ -85,8 +85,13 @@
       </section>
 
       <section class="doc-section">
-        <h2>5. Контакты</h2>
-        <p>Издатель: Anna Chemeris (Chemerys). По вопросам конфиденциальности и безопасности пишите на <a href="mailto:anna.chemeris.bvg@gmail.com">anna.chemeris.bvg@gmail.com</a>.</p>
+        <h2>5. Тексты и авторские права</h2>
+        <p>SHUKABASE AI — бесплатный некоммерческий образовательный и духовный проект для изучения книг Его Божественной Милости А. Ч. Бхактиведанты Свами Прабхупады и учебных материалов гаудия-вайшнавской традиции. Авторские права на книги, переводы и комментарии Шрилы Прабхупады принадлежат © The Bhaktivedanta Book Trust International, Inc. (BBT), а на учебные пособия — их соответствующим авторам и издателям. Если вы являетесь правообладателем и хотите уточнить атрибуцию или попросить удалить какой-либо текст из библиотеки, напишите на <a href="mailto:anna.chemeris.bvg@gmail.com">anna.chemeris.bvg@gmail.com</a> — обращение будет рассмотрено в кратчайшие сроки.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>6. Контакты</h2>
+        <p>Автор и издатель проекта: Анна Чемерис (Anna Chemeris / Chemerys). По вопросам конфиденциальности, авторских прав и работы приложения пишите на <a href="mailto:anna.chemeris.bvg@gmail.com">anna.chemeris.bvg@gmail.com</a>.</p>
       </section>
     </article>
 
@@ -95,7 +100,7 @@
         <a class="doc-hero__back" href="index.html">← Back to SHUKABASE AI</a>
         <p class="hero__eyebrow">Last updated: January 1, 2027</p>
         <h1 class="hero__title">SHUKABASE AI Privacy Policy</h1>
-        <p class="hero__lead">Applies to the SHUKABASE AI desktop application (Windows / Microsoft Store), Web App (PWA), and project website.</p>
+        <p class="hero__lead">Applies to the SHUKABASE AI desktop application (Windows / Microsoft Store), Web App, and project website.</p>
       </div>
 
       <div class="doc-callout">
@@ -105,7 +110,7 @@
       <section class="doc-section">
         <h2>1. Data Stored Locally on Your Device</h2>
         <ul>
-          <li><strong>Conversation history and display preferences</strong> (language, theme, reader font size) are stored locally in the application data folder on Windows or in your browser’s <code>localStorage</code> in the Web App.</li>
+          <li><strong>Conversation history and display preferences</strong> (language, theme) are stored locally in the application data folder on Windows or in your browser’s <code>localStorage</code> in the Web App.</li>
           <li><strong>Personal AI API key</strong> (optional, only if you enable AI chat) is stored solely on your device and is never transmitted to the publisher.</li>
         </ul>
       </section>
@@ -114,15 +119,15 @@
         <h2>2. Network Requests</h2>
         <ul>
           <li><strong>Desktop edition (reading &amp; Quick Search):</strong> runs completely offline on your computer; library searches do not leave your device.</li>
-          <li><strong>Web edition (library search):</strong> scripture search queries are sent to our public read-only search container solely to return matching passages from the library. Conversation storage endpoints are disabled on the public server and chats are never saved server-side.</li>
+          <li><strong>Web edition (library search):</strong> search queries — including the text of questions you ask the AI assistant — and requested document IDs are sent to our public read-only search container in Yandex Cloud solely to return matching passages. Conversation storage endpoints are disabled and our app does not store chat history or query logs server-side; standard cloud infrastructure logs (IP address, request timestamps) are handled by Yandex Cloud.</li>
           <li><strong>Optional AI chat:</strong> when you send a chat message, your prompt and retrieved scripture excerpts are sent directly from your device to the AI provider you configured (Google AI Studio, ProxyAPI, or OpenRouter) under that provider’s privacy policy.</li>
-          <li><strong>Update checks:</strong> standalone desktop builds outside Microsoft Store may query GitHub Releases to check for newer versions.</li>
+          <li><strong>Desktop updates:</strong> Microsoft Store builds are updated directly through Microsoft Store.</li>
         </ul>
       </section>
 
       <section class="doc-section">
         <h2>3. Optional Diagnostics</h2>
-        <p>SHUKABASE AI never collects personal identifiers, email addresses, API keys, chat contents, or reading history. Any minimal anonymous app-lifecycle telemetry can be toggled off at any time in Settings → About.</p>
+        <p>SHUKABASE AI never collects personal identifiers, email addresses, API keys, chat contents, or reading history. The Web App runs no telemetry. The desktop edition supports only optional minimal anonymous app start/exit events (Aptabase), controlled in Settings → About.</p>
       </section>
 
       <section class="doc-section">
@@ -131,8 +136,13 @@
       </section>
 
       <section class="doc-section">
-        <h2>5. Contact</h2>
-        <p>Publisher: Anna Chemeris (Chemerys). For privacy inquiries, contact <a href="mailto:anna.chemeris.bvg@gmail.com">anna.chemeris.bvg@gmail.com</a>.</p>
+        <h2>5. Texts and Copyright</h2>
+        <p>SHUKABASE AI is a free, non-commercial educational and devotional study tool for exploring the books of His Divine Grace A. C. Bhaktivedanta Swami Prabhupada and Gaudiya Vaishnava study materials. Copyright in Srila Prabhupada’s books, translations, and purports belongs to © The Bhaktivedanta Book Trust International, Inc. (BBT), and study guides belong to their respective authors and publishers. If you are a rights holder with an attribution request or takedown notice, please write to <a href="mailto:anna.chemeris.bvg@gmail.com">anna.chemeris.bvg@gmail.com</a> and we will respond promptly.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>6. Contact</h2>
+        <p>Author and publisher: Anna Chemeris (Chemerys). For privacy, copyright, or support inquiries, contact <a href="mailto:anna.chemeris.bvg@gmail.com">anna.chemeris.bvg@gmail.com</a>.</p>
       </section>
     </article>
   </main>
@@ -143,7 +153,7 @@
         <strong>SHUKABASE AI</strong> · <span data-i18n="footerTag">Библиотека книг Шрилы Прабхупады</span>
       </div>
       <div class="footer__links">
-        <a href="index.html">Home</a>
+        <a href="index.html" data-i18n="footerHome">Главная</a>
         <a href="guide.html" data-i18n="navFullGuide">Руководство</a>
         <a href="mailto:anna.chemeris.bvg@gmail.com">anna.chemeris.bvg@gmail.com</a>
         <a href="https://web.tribute.tg/d/XWN" target="_blank" rel="noopener noreferrer">Tribute</a>
