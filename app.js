@@ -27,25 +27,25 @@ const I18N = {
     formatsDesc:
       'Выбирайте то, что удобнее сегодня: быстрая веб-версия с телефона или полностью автономная библиотека на компьютере.',
     webLabel: 'В браузере · Телефон и ПК',
-    webTitle: 'Веб-версия (PWA)',
+    webTitle: 'Веб-версия',
     webPoint1: 'Открывается за секунду без установки, можно добавить на главный экран телефона.',
     webPoint2:
       'Чтение более 40 000 разделов и умный поиск по смыслу, санскриту и точным стихам (БГ 2.13, ШБ 1.8.25) доступны сразу бесплатно.',
     webPoint3: 'История ваших чатов и личный API-ключ хранятся только локально в вашем браузере.',
-    webPoint4: 'Поисковый сервер размещён в Yandex Cloud; по нашим проверкам сайт и веб-версия открываются в России без VPN.',
+    webPoint4: 'Открывается в России без VPN — и на телефоне, и на компьютере.',
     deskLabel: 'Автономно · Windows',
     deskTitle: 'Настольное приложение',
-    deskPoint1: 'Полная библиотека и векторный поиск работают на вашем компьютере даже без интернета.',
+    deskPoint1: 'Полная библиотека и умный поиск работают на вашем компьютере даже без интернета.',
     deskPoint2:
-      'Лёгкий поисковый движок на ONNX без тяжёлого PyTorch — ответ поиска за доли секунды на обычном процессоре.',
+      'Быстрая и лёгкая программа: ответ поиска за доли секунды даже на обычном ноутбуке.',
     deskPoint3: 'Удобная книжная читалка со светлой («тёплая бумага») и мягкой тёмной темой.',
     deskPoint4: 'Подходит для глубокой подготовки к лекциям, курсам Бхакти-шастри и Бхакти-вайбхава.',
     p1Title: 'Опора на сиддханту',
     p1Text:
       'Стих, пословный перевод и комментарий Шрилы Прабхупады связаны вместе. Мы вручную проверяем ответы рекомендуемых моделей на сложных вопросах по сиддханте и исключаем модели, которые искажают цитаты.',
-    p2Title: 'Гибридный поиск + GraphRAG',
+    p2Title: 'Умный поиск по смыслу и стихам',
     p2Text:
-      'Одновременный поиск по точным номерам стихов, санскритским терминам (SQLite FTS5), смысловым векторам BGE-M3 (RU + EN) и графу связей между книгами.',
+      'Находит нужные отрывки по точному номеру стиха, санскритскому термину или вопросу обычными словами — сразу по всей библиотеке на русском и английском.',
     p3Title: 'Кликабельные первоисточники',
     p3Text:
       'ИИ-помощнику предписано подкреплять ключевые утверждения ссылками на стихи — один клик открывает нужный том прямо рядом с чатом, чтобы вы могли сверить текст сами.',
@@ -92,25 +92,25 @@ const I18N = {
     formatsDesc:
       'Use whichever fits your day: an instant web app on phone and desktop, or a fully offline Windows application.',
     webLabel: 'Browser · Phone & Desktop',
-    webTitle: 'Web App (PWA)',
+    webTitle: 'Web App',
     webPoint1: 'Opens immediately with no installation and can be added to your phone home screen.',
     webPoint2:
       'Read over 40,000 sections and search by meaning, Sanskrit terms, or exact verses (BG 2.13, SB 1.8.25) completely free.',
     webPoint3: 'Your conversation history and personal API key remain stored strictly in your own browser.',
-    webPoint4: 'Search server hosted in Yandex Cloud for fast access without VPN.',
+    webPoint4: 'Works in Russia without a VPN — on both phone and desktop.',
     deskLabel: 'Offline · Windows',
     deskTitle: 'Desktop Application',
-    deskPoint1: 'Full scripture library and semantic vector search run locally even without internet.',
+    deskPoint1: 'The full scripture library and smart search work on your computer even without internet.',
     deskPoint2:
-      'Lightweight ONNX Runtime search engine without heavy PyTorch — sub-second queries on an ordinary CPU.',
+      'Fast and lightweight: sub-second search even on an ordinary laptop.',
     deskPoint3: 'A quiet, book-like reader with Warm Paper light mode and gentle dark mode.',
     deskPoint4: 'Built for deep study, lecture preparation, Bhakti-shastri, and Bhakti-vaibhava courses.',
     p1Title: 'Grounded in Siddhanta',
     p1Text:
       'Sanskrit verse, word-for-word synonyms, translation, and Srila Prabhupada’s purport stay linked together. We manually review recommended models on difficult siddhanta questions and remove models that distort citations.',
-    p2Title: 'Hybrid Search + GraphRAG',
+    p2Title: 'Smart Search by Verse & Meaning',
     p2Text:
-      'Combines exact verse lookup, SQLite FTS5 term search, multilingual BGE-M3 vectors (RU + EN + Sanskrit), and cross-book knowledge graph reports.',
+      'Finds relevant passages by exact verse number, Sanskrit term, or plain-language question across the entire Russian and English library.',
     p3Title: 'Clickable Primary Sources',
     p3Text:
       'The assistant is instructed to back key claims with clickable verse badges that open the book section right beside your conversation so you can verify every quote yourself.',
@@ -218,8 +218,8 @@ const PROVIDERS = [
     id: 'openrouter_free',
     tabRu: 'Бесплатно (OpenRouter Free)',
     tabEn: 'Free Tier (OpenRouter Free)',
-    metaRu: 'Бесплатно · GLM 5.3 и Gemma 4 31B (бесплатные серверы, бывают лимиты по очереди)',
-    metaEn: 'Free · GLM 5.3 & Gemma 4 31B (community free endpoints, rate limits apply)',
+    metaRu: 'Бесплатно · GLM 5.3 и Gemma 4 31B (бесплатный доступ, в часы нагрузки бывают паузы)',
+    metaEn: 'Free · GLM 5.3 & Gemma 4 31B (free access, occasional queue delays during peak hours)',
     stepsRu: [
       { t: 'Создайте аккаунт OpenRouter', d: 'Зайдите на <a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">openrouter.ai/keys</a> (карта не требуется).' },
       { t: 'Создайте API-ключ', d: 'Нажмите «Create API Key», задайте имя и сразу скопируйте строку <code>sk-or-v1-...</code>.' },
