@@ -221,6 +221,12 @@ const PROVIDERS = [
     ],
     tipRu: 'Модель GigaChat 4 708B в статусе Preview бесплатна (0 ₽), отвечает с глубокой опорой на первоисточники за ~20–30 секунд. Изредка (примерно 1 раз из 15) бесплатный поток может оборваться — в таком случае просто нажмите «Повторить» под ответом.',
     tipEn: 'GigaChat 4 708B is free (0 ₽) during Preview and answers with strong siddhanta accuracy in ~20–30 seconds. If a Preview stream occasionally stops early, simply tap Retry under the message.',
+    videoRu: { src: 'assets/guides/guide_cloudru_ru.mp4', poster: 'assets/guides/cloudru_ru_1.webp', dur: '1:08' },
+    shotsRu: [
+      { src: 'assets/guides/cloudru_ru_1.webp', cap: '1. Откройте Foundation Models на cloud.ru и нажмите «Начать работу»' },
+      { src: 'assets/guides/cloudru_ru_2.webp', cap: '2. В «API-ключи» создайте сервисный ключ для GigaChat 4 и скопируйте его' },
+      { src: 'assets/guides/cloudru_ru_3.webp', cap: '3. В SHUKABASE: Настройки → Cloud.ru (GigaChat 4 · РФ) → Сохранить' },
+    ],
   },
   {
     id: 'ru_proxy',
