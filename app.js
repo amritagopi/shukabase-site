@@ -43,14 +43,14 @@ const I18N = {
     androidPoint3: 'Светлая («тёплая бумага») и тёмная темы, настройка шрифта и системная кнопка «Назад».',
     androidPoint4: 'Резервное копирование и перенос чатов на другой телефон в один клик (JSON).',
     androidHowLink: 'Инструкция по установке (3 шага)',
-    androidInstallMeta: 'Android 8.0+ · Версия 2.0.4 · 5,4 МБ · без магазинов приложений и VPN',
+    androidInstallMeta: 'Android 8.0+ · Версия 2.0.5 · 5,4 МБ · без магазинов приложений и VPN',
     androidInstallTitle: 'Как установить SHUKABASE AI на Android за 1 минуту',
     androidStep1Title: 'Скачайте файл APK',
     androidStep1Text:
       'Нажмите кнопку «Скачать APK». Если браузер покажет уведомление «Файл может быть опасным», нажмите «Всё равно скачать» — Android выводит его для любых программ вне Google Play.',
     androidStep2Title: 'Разрешите установку',
     androidStep2Text:
-      'Откройте скачанный файл SHUKABASE-AI-2.0.4-android.apk в шторке уведомлений или папке «Загрузки». При первом запуске Android предложит открыть Настройки — включите «Разрешить установку из этого источника» и вернитесь назад.',
+      'Откройте скачанный файл SHUKABASE-AI-2.0.5-android.apk в шторке уведомлений или папке «Загрузки». При первом запуске Android предложит открыть Настройки — включите «Разрешить установку из этого источника» и вернитесь назад.',
     androidStep3Title: 'Нажмите «Установить»',
     androidStep3Text:
       'Подтвердите установку и нажмите «Открыть». Иконка SHUKABASE AI появится на главном экране — читать книги и искать по всей базе можно сразу без регистрации.',
@@ -131,14 +131,14 @@ const I18N = {
     androidPoint3: 'Warm Paper light mode, gentle dark mode, font sizing, and native Android Back button support.',
     androidPoint4: 'One-click JSON backup and transfer of your chats to another phone.',
     androidHowLink: 'How to install (3 steps)',
-    androidInstallMeta: 'Android 8.0+ · Version 2.0.4 · 5.4 MB · direct install, no app store or VPN needed',
+    androidInstallMeta: 'Android 8.0+ · Version 2.0.5 · 5.4 MB · direct install, no app store or VPN needed',
     androidInstallTitle: 'How to install SHUKABASE AI on Android in 1 minute',
     androidStep1Title: 'Download the APK file',
     androidStep1Text:
       'Tap “Download APK”. If your browser displays a generic warning (“File might be harmful”), tap “Download anyway” — Android shows this for every app downloaded outside Google Play.',
     androidStep2Title: 'Allow installation once',
     androidStep2Text:
-      'Open the downloaded SHUKABASE-AI-2.0.4-android.apk file from your notifications or Downloads folder. On first install, Android will offer to open Settings — enable “Allow from this source” and go back.',
+      'Open the downloaded SHUKABASE-AI-2.0.5-android.apk file from your notifications or Downloads folder. On first install, Android will offer to open Settings — enable “Allow from this source” and go back.',
     androidStep3Title: 'Tap “Install”',
     androidStep3Text:
       'Confirm installation and tap “Open”. The SHUKABASE AI icon will appear on your home screen — reading and searching the entire library work immediately without an account.',
@@ -203,6 +203,25 @@ const STUDIO_TOOLS = [
 ];
 
 const PROVIDERS = [
+  {
+    id: 'ru_cloudru',
+    tabRu: 'Бесплатно в РФ без VPN (Cloud.ru)',
+    tabEn: 'Free in Russia without VPN (Cloud.ru)',
+    metaRu: 'Бесплатно (0 ₽ в статусе Preview) · GigaChat 4 708B · Без VPN, нужен российский номер телефона',
+    metaEn: 'Free (0 ₽ in Preview) · GigaChat 4 708B · No VPN needed in Russia, requires a Russian phone number',
+    stepsRu: [
+      { t: 'Зарегистрируйтесь в Cloud.ru', d: 'Откройте <a href="https://console.cloud.ru/spa/ml-foundation-models" target="_blank" rel="noopener noreferrer">Cloud.ru Evolution Foundation Models</a> и создайте аккаунт (для регистрации строго требуется российский номер телефона, карта для бесплатной модели не нужна).' },
+      { t: 'Выпустите API-ключ', d: 'В левом меню откройте раздел <a href="https://console.cloud.ru/spa/ml-foundation-models/api-keys" target="_blank" rel="noopener noreferrer">Foundation Models → API-ключи</a>, создайте API-ключ сервисного аккаунта и сразу скопируйте секрет.' },
+      { t: 'Вставьте ключ в SHUKABASE', d: 'Откройте Настройки → вкладка <strong>«Cloud.ru (GigaChat 4 · РФ)»</strong>, вставьте ключ и оставьте модель <strong>GigaChat 4 708B (Бесплатная · Preview)</strong> — она прошла нашу полную проверку по сиддханте и точным цитатам.' },
+    ],
+    stepsEn: [
+      { t: 'Sign up on Cloud.ru', d: 'Open <a href="https://console.cloud.ru/spa/ml-foundation-models" target="_blank" rel="noopener noreferrer">Cloud.ru Evolution Foundation Models</a> and create an account (registration strictly requires a Russian phone number; no card needed for the free Preview model).' },
+      { t: 'Create an API Key', d: 'Open <a href="https://console.cloud.ru/spa/ml-foundation-models/api-keys" target="_blank" rel="noopener noreferrer">Foundation Models → API Keys</a>, generate a service account API key, and copy the secret right away.' },
+      { t: 'Paste into SHUKABASE', d: 'Open Settings → <strong>Cloud.ru (GigaChat 4)</strong> tab, paste the key, and keep <strong>GigaChat 4 708B (Free · Preview)</strong> — verified in our full siddhanta and citation benchmark.' },
+    ],
+    tipRu: 'Модель GigaChat 4 708B в статусе Preview бесплатна (0 ₽), отвечает с глубокой опорой на первоисточники за ~20–30 секунд. Изредка (примерно 1 раз из 15) бесплатный поток может оборваться — в таком случае просто нажмите «Повторить» под ответом.',
+    tipEn: 'GigaChat 4 708B is free (0 ₽) during Preview and answers with strong siddhanta accuracy in ~20–30 seconds. If a Preview stream occasionally stops early, simply tap Retry under the message.',
+  },
   {
     id: 'ru_proxy',
     tabRu: 'Россия без VPN (ProxyAPI)',
@@ -312,7 +331,7 @@ function safeSet(key, val) {
 let lang = safeGet('shukabase_site_lang') || 'ru';
 let activeCat = 'all';
 let activeFaqCat = 'all';
-let activeProvider = 'ru_proxy';
+let activeProvider = 'ru_cloudru';
 let theme =
   safeGet('shukabase_site_theme') ||
   (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
