@@ -1134,6 +1134,9 @@ p, li {
 
 /* Long-form document pages (Guide & Privacy) */
 .doc-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
   padding-block: clamp(var(--space-10), 5vw, var(--space-16)) var(--space-8);
 }
 
