@@ -1,7 +1,27 @@
 {
+  "id": "./",
   "name": "SHUKABASE AI",
-  "short_name": "SHUKABASE AI",
+  "short_name": "SHUKABASE",
+  "description": "Библиотека книг Шрилы Прабхупады с умным поиском и ИИ-ассистентом",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
   "theme_color": "#FAF6EF",
   "background_color": "#FAF6EF",
-  "display": "standalone"
+  "icons": [
+    {
+      "src": "logo192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "logo512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }
