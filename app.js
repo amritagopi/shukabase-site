@@ -21,12 +21,14 @@ const I18N = {
     heroLead:
       'Бхагавад-гита, Шримад-Бхагаватам, Чайтанья-чаритамрита, Нектар преданности, Нектар наставлений, Шри Ишопанишад и другие книги Шрилы Прабхупады в единой базе. Задавайте философские вопросы обычным языком и получайте ответы с опорой на первоисточники и кликабельными ссылками прямо на стихи и комментарии.',
     ctaWeb: 'Открыть веб-версию',
+    ctaAndroid: 'Скачать для Android',
+    ctaAndroidApk: 'Скачать APK · 5,4 МБ',
     ctaDesktop: 'Скачать для Windows',
     heroNote:
       'Бесплатно, без регистрации и подписок.',
-    formatsTitle: 'Два формата на одной базе знаний',
+    formatsTitle: 'Три формата на одной базе знаний',
     formatsDesc:
-      'Выбирайте то, что удобнее сегодня: быстрая веб-версия с телефона или полностью автономная библиотека на компьютере.',
+      'Выбирайте то, что удобнее сегодня: быстрая веб-версия в браузере, приложение для Android с локальным кэшем или полностью автономная библиотека на Windows.',
     webLabel: 'В браузере · Телефон и ПК',
     webTitle: 'Веб-версия',
     webPoint1: 'Открывается за секунду без установки, можно добавить на главный экран телефона.',
@@ -34,6 +36,26 @@ const I18N = {
       'Чтение более 36 500 разделов и умный поиск по смыслу, санскриту и точным стихам (БГ 2.13, ШБ 1.8.25) доступны сразу бесплатно.',
     webPoint3: 'История ваших чатов и личный API-ключ хранятся только локально в вашем браузере.',
     webPoint4: 'Открывается в России без VPN — и на телефоне, и на компьютере.',
+    androidLabel: 'APK · 5,4 МБ · Android 8+',
+    androidTitle: 'Приложение для Android',
+    androidPoint1: 'Устанавливается напрямую с сайта без магазинов приложений и VPN — работает в России и по всему миру.',
+    androidPoint2: 'История чатов и открытые главы автоматически кэшируются на телефоне и открываются даже без сети.',
+    androidPoint3: 'Светлая («тёплая бумага») и тёмная темы, настройка шрифта и системная кнопка «Назад».',
+    androidPoint4: 'Резервное копирование и перенос чатов на другой телефон в один клик (JSON).',
+    androidHowLink: 'Инструкция по установке (3 шага)',
+    androidInstallMeta: 'Android 8.0+ · Версия 2.0.2 · 5,4 МБ · без магазинов приложений и VPN',
+    androidInstallTitle: 'Как установить SHUKABASE AI на Android за 1 минуту',
+    androidStep1Title: 'Скачайте файл APK',
+    androidStep1Text:
+      'Нажмите кнопку «Скачать APK». Если браузер покажет уведомление «Файл может быть опасным», нажмите «Всё равно скачать» — Android выводит его для любых программ вне Google Play.',
+    androidStep2Title: 'Разрешите установку',
+    androidStep2Text:
+      'Откройте скачанный файл SHUKABASE-AI-2.0.2-android.apk в шторке уведомлений или папке «Загрузки». При первом запуске Android предложит открыть Настройки — включите «Разрешить установку из этого источника» и вернитесь назад.',
+    androidStep3Title: 'Нажмите «Установить»',
+    androidStep3Text:
+      'Подтвердите установку и нажмите «Открыть». Иконка SHUKABASE AI появится на главном экране — читать книги и искать по всей базе можно сразу без регистрации.',
+    androidVerifyText:
+      'Файл подписан релизным ключом автора, не запрашивает лишних разрешений (только интернет) и проверяется по SHA-256:',
     deskLabel: 'Автономно · Windows',
     deskTitle: 'Настольное приложение',
     deskPoint1: 'Полная библиотека и умный поиск работают на вашем компьютере даже без интернета.',
@@ -87,12 +109,14 @@ const I18N = {
     heroLead:
       'Bhagavad-gita, Srimad-Bhagavatam, Caitanya-caritamrta, Nectar of Devotion, Nectar of Instruction, Sri Isopanisad, and Srila Prabhupada’s other books unified in one fast library. Ask philosophical questions in natural language and receive source-grounded answers with clickable verse citations.',
     ctaWeb: 'Open Web App',
+    ctaAndroid: 'Download for Android',
+    ctaAndroidApk: 'Download APK · 5.4 MB',
     ctaDesktop: 'Download for Windows',
     heroNote:
       'Free — no registration or subscriptions.',
-    formatsTitle: 'Two Formats, One Unified Library',
+    formatsTitle: 'Three Formats, One Unified Library',
     formatsDesc:
-      'Use whichever fits your day: an instant web app on phone and desktop, or a fully offline Windows application.',
+      'Use whichever fits your day: an instant web app in your browser, an Android app with local caching, or a fully offline Windows application.',
     webLabel: 'Browser · Phone & Desktop',
     webTitle: 'Web App',
     webPoint1: 'Opens immediately with no installation and can be added to your phone home screen.',
@@ -100,6 +124,26 @@ const I18N = {
       'Read over 36,500 sections and search by meaning, Sanskrit terms, or exact verses (BG 2.13, SB 1.8.25) completely free.',
     webPoint3: 'Your conversation history and personal API key remain stored strictly in your own browser.',
     webPoint4: 'Works in Russia without a VPN — on both phone and desktop.',
+    androidLabel: 'APK · 5.4 MB · Android 8+',
+    androidTitle: 'Android App',
+    androidPoint1: 'Installs directly from this site with no app stores or VPN — works worldwide.',
+    androidPoint2: 'Chat history and opened chapters are cached locally on your phone for offline reading.',
+    androidPoint3: 'Warm Paper light mode, gentle dark mode, font sizing, and native Android Back button support.',
+    androidPoint4: 'One-click JSON backup and transfer of your chats to another phone.',
+    androidHowLink: 'How to install (3 steps)',
+    androidInstallMeta: 'Android 8.0+ · Version 2.0.2 · 5.4 MB · direct install, no app store or VPN needed',
+    androidInstallTitle: 'How to install SHUKABASE AI on Android in 1 minute',
+    androidStep1Title: 'Download the APK file',
+    androidStep1Text:
+      'Tap “Download APK”. If your browser displays a generic warning (“File might be harmful”), tap “Download anyway” — Android shows this for every app downloaded outside Google Play.',
+    androidStep2Title: 'Allow installation once',
+    androidStep2Text:
+      'Open the downloaded SHUKABASE-AI-2.0.2-android.apk file from your notifications or Downloads folder. On first install, Android will offer to open Settings — enable “Allow from this source” and go back.',
+    androidStep3Title: 'Tap “Install”',
+    androidStep3Text:
+      'Confirm installation and tap “Open”. The SHUKABASE AI icon will appear on your home screen — reading and searching the entire library work immediately without an account.',
+    androidVerifyText:
+      'Signed with the author’s release key, requests only internet access, and can be verified by SHA-256:',
     deskLabel: 'Offline · Windows',
     deskTitle: 'Desktop Application',
     deskPoint1: 'The full scripture library and smart search work on your computer even without internet.',

@@ -604,8 +604,8 @@ p, li {
 /* Formats comparison */
 .formats {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-6);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
 }
 
 .format-card {
@@ -703,6 +703,84 @@ p, li {
 .format-card__footer {
   margin-top: auto;
   padding-top: var(--space-3);
+}
+
+.format-card__footer--stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.format-card__sublink {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-primary);
+  text-decoration: none;
+  border-bottom: 1px dashed color-mix(in srgb, var(--color-primary) 45%, transparent);
+  padding-bottom: 1px;
+  transition: color var(--transition-interactive), border-color var(--transition-interactive);
+}
+
+.format-card__sublink:hover {
+  color: var(--color-primary-hover);
+  border-bottom-color: var(--color-primary-hover);
+}
+
+/* Android APK quick install panel */
+.android-install {
+  position: relative;
+  overflow: hidden;
+  margin-top: var(--space-8);
+  scroll-margin-top: 92px;
+}
+
+.android-install::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--feather-gradient);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.android-install__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-6);
+  margin-bottom: var(--space-6);
+}
+
+.android-install__head .guide-panel__meta {
+  margin-bottom: var(--space-2);
+}
+
+.android-install__title {
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  line-height: 1.2;
+}
+
+.android-install__tip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-2);
+}
+
+.android-install__hash {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.78em;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  padding: 2px 7px;
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  word-break: break-all;
 }
 
 /* Principles row */
@@ -1399,6 +1477,12 @@ p, li {
   min-height: 44px;
 }
 
+@media (max-width: 980px) {
+  .formats {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 860px) {
   .nav {
     display: none;
@@ -1428,11 +1512,20 @@ p, li {
 
   .hero__actions .btn,
   .format-card__footer .btn,
+  .android-install__head .btn,
   .support__actions .btn,
   .guide-footer-cta .btn {
     width: 100%;
     min-height: 50px;
     font-size: var(--text-base);
+  }
+
+  .format-card__footer--stack {
+    align-items: stretch;
+  }
+
+  .format-card__sublink {
+    align-self: center;
   }
 
   .tab {

@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <header class="header">
@@ -62,6 +62,10 @@
           </p>
           <div class="hero__actions">
             <a class="btn btn--primary" id="webAppLink" href="app/" target="_blank" rel="noopener noreferrer" data-i18n="ctaWeb">Открыть веб-версию</a>
+            <a class="btn btn--secondary" href="#android-install">
+              <svg class="btn__icon" width="17" height="17" viewBox="0 0 24 24" fill="#3DDC84" aria-hidden="true"><path d="M17.523 15.341a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm-11.046 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm11.405-6.02 1.997-3.46a.416.416 0 0 0-.152-.567.416.416 0 0 0-.568.152L17.137 8.95a12.31 12.31 0 0 0-10.274 0L4.84 5.446a.416.416 0 0 0-.568-.152.416.416 0 0 0-.152.567l1.997 3.46C2.688 11.186.343 14.658 0 18.761h24c-.344-4.103-2.688-7.575-6.118-9.44z"/></svg>
+              <span data-i18n="ctaAndroid">Скачать для Android</span>
+            </a>
             <!-- Replace href with Microsoft Store URL once published -->
             <a class="btn btn--secondary" href="guide.html#ru-what">
               <svg class="btn__icon" width="16" height="16" viewBox="0 0 221 221" aria-hidden="true"><path d="M104.868 104.868H0V0h104.868z" fill="#f35325"/><path d="M220.654 104.868H115.787V0h104.867z" fill="#81bc06"/><path d="M104.865 220.695H0V115.828h104.865z" fill="#05a6f0"/><path d="M220.654 220.695H115.787V115.828h104.867z" fill="#ffba08"/></svg>
@@ -81,9 +85,9 @@
     <section class="section section--surface" id="formats">
       <div class="container">
         <div class="section__header">
-          <h2 class="section__title" data-i18n="formatsTitle">Два формата на одной базе знаний</h2>
+          <h2 class="section__title" data-i18n="formatsTitle">Три формата на одной базе знаний</h2>
           <p class="section__desc" data-i18n="formatsDesc">
-            Выбирайте то, что удобнее сегодня: быстрая веб-версия с телефона или полностью автономная библиотека на компьютере.
+            Выбирайте то, что удобнее сегодня: быстрая веб-версия в браузере, приложение для Android с локальным кэшем или полностью автономная библиотека на Windows.
           </p>
         </div>
 
@@ -99,6 +103,24 @@
             </ul>
             <div class="format-card__footer">
               <a class="btn btn--primary" href="app/" target="_blank" rel="noopener noreferrer" data-i18n="ctaWeb">Открыть веб-версию</a>
+            </div>
+          </article>
+
+          <article class="format-card">
+            <span class="format-card__label" data-i18n="androidLabel">APK · 5,4 МБ · Android 8+</span>
+            <h3 class="format-card__title" data-i18n="androidTitle">Приложение для Android</h3>
+            <ul class="format-card__list">
+              <li data-i18n="androidPoint1">Устанавливается напрямую с сайта без магазинов приложений и VPN — работает в России и по всему миру.</li>
+              <li data-i18n="androidPoint2">История чатов и открытые главы автоматически кэшируются на телефоне и открываются даже без сети.</li>
+              <li data-i18n="androidPoint3">Светлая («тёплая бумага») и тёмная темы, настройка шрифта и системная кнопка «Назад».</li>
+              <li data-i18n="androidPoint4">Резервное копирование и перенос чатов на другой телефон в один клик (JSON).</li>
+            </ul>
+            <div class="format-card__footer format-card__footer--stack">
+              <a class="btn btn--secondary" href="downloads/SHUKABASE-AI-2.0.2-android.apk" download="SHUKABASE-AI-2.0.2-android.apk">
+                <svg class="btn__icon" width="17" height="17" viewBox="0 0 24 24" fill="#3DDC84" aria-hidden="true"><path d="M17.523 15.341a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm-11.046 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm11.405-6.02 1.997-3.46a.416.416 0 0 0-.152-.567.416.416 0 0 0-.568.152L17.137 8.95a12.31 12.31 0 0 0-10.274 0L4.84 5.446a.416.416 0 0 0-.568-.152.416.416 0 0 0-.152.567l1.997 3.46C2.688 11.186.343 14.658 0 18.761h24c-.344-4.103-2.688-7.575-6.118-9.44z"/></svg>
+                <span data-i18n="ctaAndroidApk">Скачать APK · 5,4 МБ</span>
+              </a>
+              <a class="format-card__sublink" href="#android-install" data-i18n="androidHowLink">Инструкция по установке (3 шага)</a>
             </div>
           </article>
 
@@ -119,6 +141,37 @@
             </a>
             </div>
           </article>
+        </div>
+
+        <div class="guide-panel android-install" id="android-install">
+          <div class="android-install__head">
+            <div>
+              <p class="guide-panel__meta" data-i18n="androidInstallMeta">Android 8.0+ · Версия 2.0.2 · 5,4 МБ · без магазинов приложений и VPN</p>
+              <h3 class="android-install__title" data-i18n="androidInstallTitle">Как установить SHUKABASE AI на Android за 1 минуту</h3>
+            </div>
+            <a class="btn btn--primary" href="downloads/SHUKABASE-AI-2.0.2-android.apk" download="SHUKABASE-AI-2.0.2-android.apk">
+              <svg class="btn__icon" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.586l2.293-2.293a1 1 0 1 1 1.414 1.414l-4 4a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L11 13.586V4a1 1 0 0 1 1-1zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1z"/></svg>
+              <span data-i18n="ctaAndroidApk">Скачать APK · 5,4 МБ</span>
+            </a>
+          </div>
+          <ol class="steps">
+            <li class="step">
+              <h4 class="step__title" data-i18n="androidStep1Title">Скачайте файл APK</h4>
+              <p class="step__text" data-i18n="androidStep1Text">Нажмите кнопку «Скачать APK». Если браузер покажет уведомление «Файл может быть опасным», нажмите «Всё равно скачать» — Android выводит его для любых программ вне Google Play.</p>
+            </li>
+            <li class="step">
+              <h4 class="step__title" data-i18n="androidStep2Title">Разрешите установку</h4>
+              <p class="step__text" data-i18n="androidStep2Text">Откройте скачанный файл SHUKABASE-AI-2.0.2-android.apk в шторке уведомлений или папке «Загрузки». При первом запуске Android предложит открыть Настройки — включите «Разрешить установку из этого источника» и вернитесь назад.</p>
+            </li>
+            <li class="step">
+              <h4 class="step__title" data-i18n="androidStep3Title">Нажмите «Установить»</h4>
+              <p class="step__text" data-i18n="androidStep3Text">Подтвердите установку и нажмите «Открыть». Иконка SHUKABASE AI появится на главном экране — читать книги и искать по всей базе можно сразу без регистрации.</p>
+            </li>
+          </ol>
+          <p class="guide-panel__tip android-install__tip">
+            <span data-i18n="androidVerifyText">Файл подписан релизным ключом автора, не запрашивает лишних разрешений (только интернет) и проверяется по SHA-256:</span>
+            <code class="android-install__hash">06fb0ec2c0089e4df379becccf80e1bc76c2cba51fb454f84937cf158f6368d6</code>
+          </p>
         </div>
 
         <div class="principles">
@@ -222,6 +275,6 @@
   </footer>
 
   <script src="faq.js" defer></script>
-  <script src="app.js?v=3" defer></script>
+  <script src="app.js?v=4" defer></script>
 </body>
 </html>
